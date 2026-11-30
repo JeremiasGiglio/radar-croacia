@@ -15,6 +15,14 @@ const elegir = async (page: Page, sel: string) => {
 };
 
 test.beforeEach(async ({ page }) => {
+  // ZL-199: el aviso del 30/11 no tapa los demás tests (se prueba aparte, con el reloj fijo).
+  await page.addInitScript(() => {
+    try {
+      sessionStorage.setItem("radar-aviso-imin", "1");
+    } catch {
+      /* nada */
+    }
+  });
   // ZL-129: el beacon de Web Analytics no sale a la red en los tests.
   await page.route(/cloudflareinsights\.com/, (r) =>
     r.fulfill({ status: 200, contentType: "text/javascript", body: "" }),
