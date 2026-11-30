@@ -59,6 +59,14 @@ function pixel(png: Buffer, x: number, y: number): number[] {
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 test.beforeEach(async ({ page }) => {
+  // ZL-199: el aviso del 30/11 no tapa los demás tests (se prueba aparte, con el reloj fijo).
+  await page.addInitScript(() => {
+    try {
+      sessionStorage.setItem("radar-aviso-imin", "1");
+    } catch {
+      /* nada */
+    }
+  });
   await page.route(/cloudflareinsights\.com/, (r) =>
     r.fulfill({ status: 200, contentType: "text/javascript", body: "" }),
   );

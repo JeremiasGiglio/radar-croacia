@@ -585,10 +585,44 @@ function start(DB, CONTACT) {
     waGeneral(CONTACT, DB);
   });
   var chat = initChat(CONTACT, DB, mostrar);
+  avisoDelDia(document.getElementById("aviso-imin"), Date.now());
   // Links de afuera: /?f=<id> abre esa ficha; /?chat=1 abre el chat (desde las páginas de cada ficha).
   var q = new URLSearchParams(location.search);
   if (q.get("f")) mostrar(q.get("f"));
   if (q.get("chat") === "1" && chat) chat.open();
+}
+
+/* ---------- Aviso de un solo día (ZL-199) ---------- */
+// La charla del Radar en el IV Encuentro: se ve el 30/11/2026 desde las 00:00 hasta las 19:15 de Argentina
+// (cuando termina el panel), una sola vez por pestaña. Fuera de esa ventana no hace nada.
+var AVISO_DESDE = Date.parse("2026-11-30T00:00:00-03:00"),
+  AVISO_HASTA = Date.parse("2026-11-30T19:15:00-03:00"),
+  AVISO_CLAVE = "radar-aviso-imin";
+function avisoDelDia(dlg, ahora) {
+  if (!dlg || typeof dlg.showModal !== "function") return false;
+  if (ahora < AVISO_DESDE || ahora >= AVISO_HASTA) return false;
+  try {
+    if (sessionStorage.getItem(AVISO_CLAVE)) return false;
+  } catch (e) {
+    void e; // sin almacenamiento: se muestra igual
+  }
+  function cerrar() {
+    if (dlg.open) dlg.close();
+  }
+  dlg.addEventListener("close", function () {
+    try {
+      sessionStorage.setItem(AVISO_CLAVE, "1");
+    } catch (e) {
+      void e; // sin almacenamiento: puede volver a salir
+    }
+  });
+  document.getElementById("aviso-imin-x").onclick = cerrar;
+  // Tocar afuera de la ventana también la cierra.
+  dlg.addEventListener("click", function (ev) {
+    if (ev.target === dlg) cerrar();
+  });
+  dlg.showModal();
+  return true;
 }
 
 /* ---------- Chat: asistente con IA sobre las fichas verificadas ---------- */

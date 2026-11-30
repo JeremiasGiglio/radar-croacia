@@ -1335,3 +1335,92 @@ header h1 {
     max-height: min(78vh, 760px);
   }
 }
+
+/* ---------- Aviso de un solo día (ZL-199) ---------- */
+.aviso {
+  width: min(520px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 18px 48px rgba(13, 23, 32, 0.35);
+}
+.aviso::backdrop {
+  background: rgba(13, 23, 32, 0.55);
+}
+.aviso-in {
+  position: relative;
+  padding: 28px 24px 24px;
+  border-top: 6px solid var(--red);
+}
+.aviso-x {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+.aviso-k {
+  margin: 0 40px 6px 0;
+  font: 600 14px var(--display);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.aviso h2 {
+  margin: 0 0 10px;
+  font: 700 26px/1.1 var(--display);
+  letter-spacing: 0;
+  text-transform: none;
+}
+.aviso p {
+  margin: 0 0 14px;
+  line-height: 1.45;
+}
+.aviso-h {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 0 0 18px;
+  padding: 0;
+  list-style: none;
+  font: 700 28px var(--display);
+}
+.aviso-h span {
+  display: block;
+  font: 400 12px var(--body);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.aviso-a {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+}
+.aviso-a a {
+  color: var(--sea);
+  font-weight: 600;
+}
+.aviso-a .aviso-b {
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: #c8102e;
+  color: #fff;
+  text-decoration: none;
+}
+.aviso-x:focus-visible,
+.aviso-a a:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 2px;
+}
