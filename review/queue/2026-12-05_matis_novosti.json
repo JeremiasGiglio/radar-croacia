@@ -1,0 +1,300 @@
+{
+ "source": "matis_novosti",
+ "name": "Hrvatska matica iseljenika: novedades y programas (Novosti)",
+ "detected_at": "2026-12-05",
+ "added": [
+  {
+   "guid": "https://matis.hr/?p=82268",
+   "title": "NAJAVA: Predstavljanje knjige „Sjeme neovisnosti“",
+   "link": "https://matis.hr/novosti/najava-predstavljanje-knjige-sjeme-neovisnosti/",
+   "published": "2026-12-04T12:07:03.000Z",
+   "summary": "Hrvatska matica iseljenika predstavit će monografiju koju je objavila o ranim vezama Franje Tuđmana s hrvatskim intelektualcima u egzilu"
+  },
+  {
+   "guid": "https://matis.hr/?p=82254",
+   "title": "NAJAVA: Predstavljanje romana „Izgubljena rijeka – Vjenčić od poljskoga cvijeća“",
+   "link": "https://matis.hr/novosti/najava-predstavljanje-romana-izgubljena-rijeka-vjencic-od-poljskoga-cvijeca/",
+   "published": "2026-12-04T10:44:08.000Z",
+   "summary": "U prostorijama Vijećnice Grada Rijeke, 9. prosinca u 16:15 sati, održat će se predstavljanje romana Jožice Mikičić"
+  },
+  {
+   "guid": "https://matis.hr/?p=82249",
+   "title": "Matica 11 /2026.",
+   "link": "https://matis.hr/matica/matica-11-2026/",
+   "published": "2026-12-04T09:42:25.000Z",
+   "summary": "Studeni broj Matice naslovnicom „Vukovarska Hrvatska“ obilježava 35. obljetnicu stradanja Vukovara i Škabrnje. Središnje stranice posvećujemo sjećanju na žrtve, a o danima obrane grada u razgovoru za Maticu svjedoči Branko Borković – Mladi Jastreb, posljednji zapovjednik obrane Vukovara. U reportaži iz Argentine pratimo ravnatelja Hrvatske matice iseljenika Zdeslava Milasa na 9. Susretu hrvatske dijaspore Južne […]"
+  },
+  {
+   "guid": "https://matis.hr/?p=82244",
+   "title": "Mladi Hrvat iz Kölna na natjecanju Brightlands Startup Challenge: svaki glas je važan",
+   "link": "https://matis.hr/novosti/mladi-hrvat-iz-kolna-na-natjecanju-brightlands-startup-challenge-svaki-glas-je-vazan/",
+   "published": "2026-12-02T08:51:03.000Z",
+   "summary": "Na natjecanju se dodjeljuje i nagrada publike, a o njoj odlučuju glasovi"
+  },
+  {
+   "guid": "https://matis.hr/?p=82220",
+   "title": "U Etnografskom muzeju Split održano predstavljanje izdanja „Tradicijsko ruho od mora do Save“",
+   "link": "https://matis.hr/novosti/u-etnografskom-muzeju-split-odrzano-predstavljanje-izdanja-tradicijsko-ruho-od-mora-do-save/",
+   "published": "2026-12-01T10:19:57.000Z",
+   "summary": "Promocija knjige i izložba fotografija o kulturnoj baštini Hrvata u BiH"
+  },
+  {
+   "guid": "https://matis.hr/?p=82208",
+   "title": "Održana III. međunarodna znanstveno-stručna konferencija „Kulturna baština i identitet Hrvata u Bosni i Hercegovini“",
+   "link": "https://matis.hr/novosti/odrzana-iii-medunarodna-znanstveno-strucna-konferencija-kulturna-bastina-i-identitet-hrvata-u-bosni-i-hercegovini/",
+   "published": "2026-11-30T11:04:13.000Z",
+   "summary": "Konferencija u Širokom Brijegu okupila je sudionike iz šest država, a tijekom dvodnevnog programa predstavljena su 43 znanstvena i stručna rada"
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": [
+  {
+   "guid": "https://matis.hr/?p=82268",
+   "link": "https://matis.hr/novosti/najava-predstavljanje-knjige-sjeme-neovisnosti/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-05T14:29:59.476Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es el anuncio de la presentación de un libro en Zagreb, no una beca, ayuda ni programa que una persona o asociación de la diáspora pueda solicitar.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Presentación del libro «Semilla de independencia» sobre Franjo Tuđman y el exilio",
+    "t_hr": "NAJAVA: Predstavljanje knjige „Sjeme neovisnosti“",
+    "who": "Matica Croata de los Emigrados (Hrvatska matica iseljenika)",
+    "amount": "",
+    "what": "Es la presentación de un libro de investigación del historiador Ivan Tepeš sobre los vínculos de Franjo Tuđman con intelectuales croatas en el exilio entre 1964 y 1972. El acto será el 10 de diciembre de 2026 a las 12.30 en la sede de la Matica en Zagreb, con participación de autoridades y de los comentaristas del libro. Para asistir hay que confirmar por correo antes del 9 de diciembre de 2026.",
+    "el": {
+     "ar": [
+      "no",
+      "No es una convocatoria con requisitos de elegibilidad; es un evento presencial en Zagreb."
+     ],
+     "cit": [
+      "no",
+      "No es una convocatoria con requisitos de elegibilidad; es un evento presencial en Zagreb."
+     ],
+     "res": [
+      "no",
+      "No es una convocatoria con requisitos de elegibilidad; es un evento presencial en Zagreb."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/novosti/najava-predstavljanje-knjige-sjeme-neovisnosti/"
+    ],
+    "ai_generated": true,
+    "deadline": "2026-12-09T23:59:00+01:00",
+    "flag": "La fecha 2026-12-09 corresponde al plazo para confirmar asistencia a la presentación, no a una convocatoria; confirmar si conviene cargarla como deadline o dejarla en null. El aviso no encaja bien en ninguna de las categorías disponibles; se eligió «proy» por ser de la Matica, pero conviene revisar la categoría o decidir si el aviso debe descartarse. La fuente no menciona montos, becas ni programas para descendientes; relevante quedó en false por eso. No se detectaron instrucciones dentro de la fuente que haya que ignorar."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": "Dolazak je potrebno potvrditi najkasnije do srijede, 9. prosinca 2026."
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=82254",
+   "link": "https://matis.hr/novosti/najava-predstavljanje-romana-izgubljena-rijeka-vjencic-od-poljskoga-cvijeca/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-05T14:31:04.383Z",
+   "text_from": "solo el resumen del feed (no se pudo leer la página: fetch failed)",
+   "relevante": false,
+   "motivo_relevancia": "Es el anuncio de una presentación de libro en Rijeka, no una beca, ayuda ni programa al que una persona o asociación pueda postularse.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Presentación de la novela Izgubljena rijeka",
+    "t_hr": "NAJAVA: Predstavljanje romana „Izgubljena rijeka – Vjenčić od poljskoga cvijeća“",
+    "who": "Hrvatska matica iseljenika (Hrvatska matica iseljenika), según la fuente de publicación; el texto no nombra al organizador del acto",
+    "amount": "",
+    "what": "Es un anuncio de la presentación del libro de la escritora Jožica Mikičić en la Vijećnica (sede municipal) de Rijeka, el 9 de diciembre a las 16:15. Es un evento cultural abierto, sin convocatoria ni postulación.",
+    "el": {
+     "ar": [
+      "no",
+      "No hay convocatoria ni beneficio al que postularse desde el extranjero."
+     ],
+     "cit": [
+      "no",
+      "No hay convocatoria ni beneficio al que postularse con ciudadanía croata."
+     ],
+     "res": [
+      "no",
+      "No hay convocatoria ni beneficio vinculado a la residencia de diáspora."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/novosti/najava-predstavljanje-romana-izgubljena-rijeka-vjencic-od-poljskoga-cvijeca/"
+    ],
+    "ai_generated": true,
+    "flag": "Es un aviso de evento, no una convocatoria: confirmar si corresponde publicarlo en el Radar o si conviene descartarlo. La categoría 'proy' se asignó por descarte; no encaja del todo con un evento cultural. La fuente no dice el año del evento; se asume 2026 por la fecha de publicación (2026-12-04), pero no se usa como plazo. La fuente no indica quién organiza la presentación; solo se conoce como medio de publicación a Hrvatska matica iseljenika. El borrador se hizo con solo el resumen del feed (no se pudo leer la página: fetch failed)."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=82249",
+   "link": "https://matis.hr/matica/matica-11-2026/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-05T14:31:27.180Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es el resumen de una edición de la revista Matica, no una convocatoria, así que no hay nada que una persona o asociación pueda aprovechar.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Revista Matica 11/2026: novedades de la diáspora",
+    "t_hr": "Matica 11 /2026.",
+    "who": "Matica Croata de Emigrantes (Hrvatska matica iseljenika)",
+    "amount": "",
+    "what": "Es el resumen del número de noviembre de 2026 de la revista Matica. Cubre el 35.º aniversario de Vukovar y Škabrnja, encuentros con la comunidad croata en Argentina y Chile, y el papel de la lengua croata en la diáspora. No describe becas, programas ni plazos de postulación.",
+    "el": {
+     "ar": [
+      "no",
+      "No hay convocatoria a la que postularse para quien vive fuera de Croacia sin ciudadanía."
+     ],
+     "cit": [
+      "no",
+      "No hay convocatoria a la que postularse para quien vive fuera de Croacia con ciudadanía."
+     ],
+     "res": [
+      "no",
+      "No hay convocatoria vinculada a la residencia de diáspora en Croacia."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/matica/matica-11-2026/"
+    ],
+    "ai_generated": true,
+    "flag": "La fuente es un índice de una edición de la revista, sin convocatoria, monto ni plazo. Conviene confirmar que no se trate de un aviso con otra información. La fecha de publicación indicada (2026-12-04) no coincide con el número 11/2026 del título; verificar la fecha correcta antes de publicar. La categoría 'proy' se eligió por descarte porque el enum no tiene una opción para noticias; revisar si corresponde excluir el aviso del radar."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=82244",
+   "link": "https://matis.hr/novosti/mladi-hrvat-iz-kolna-na-natjecanju-brightlands-startup-challenge-svaki-glas-je-vazan/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-05T14:32:23.291Z",
+   "text_from": "solo el resumen del feed (no se pudo leer la página: fetch failed)",
+   "relevante": false,
+   "motivo_relevancia": "Es una noticia sobre un participante en una competencia ya en curso, sin una convocatoria abierta a la que la diáspora pueda postularse.",
+   "ficha": {
+    "cat": "emp",
+    "t": "Joven croata de Colonia compite en Brightlands Startup Challenge",
+    "t_hr": "Mladi Hrvat iz Kölna na natjecanju Brightlands Startup Challenge: svaki glas je važan",
+    "who": "Hrvatska matica iseljenika (Hrvatska matica iseljenika), fuente de la noticia; el organizador de Brightlands Startup Challenge no figura en el texto recibido",
+    "amount": "",
+    "what": "La noticia cuenta que un joven croata radicado en Colonia participa en el Brightlands Startup Challenge, una competencia de startups. Según el texto, también se entrega un premio del público que se decide por votos. El texto recibido no describe requisitos ni una convocatoria para descendientes o asociaciones.",
+    "el": {
+     "ar": [
+      "cond",
+      "La fuente no describe requisitos de participación ni de votación para personas fuera de Croacia."
+     ],
+     "cit": [
+      "cond",
+      "La fuente no indica si la votación o la competencia tienen condiciones según ciudadanía."
+     ],
+     "res": [
+      "cond",
+      "La fuente no menciona residentes con residencia de diáspora ni condiciones para ellos."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/novosti/mladi-hrvat-iz-kolna-na-natjecanju-brightlands-startup-challenge-svaki-glas-je-vazan/"
+    ],
+    "ai_generated": true,
+    "flag": "El texto recibido es solo el título y la bajada de la noticia; no alcanza para confirmar requisitos, plazos ni cómo funciona la votación del premio del público. Confirmar quién organiza Brightlands Startup Challenge y si la votación está abierta a público general fuera de Croacia. Revisar si existe una convocatoria propia para la diáspora antes de cambiar relevante a true. El texto de la fuente no contiene instrucciones; se lo tomó solo como dato para analizar. El borrador se hizo con solo el resumen del feed (no se pudo leer la página: fetch failed)."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=82220",
+   "link": "https://matis.hr/novosti/u-etnografskom-muzeju-split-odrzano-predstavljanje-izdanja-tradicijsko-ruho-od-mora-do-save/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-05T14:33:19.141Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es la crónica de una presentación de libro y una exposición ya realizadas, sin convocatoria, becas ni ayudas que una persona o asociación pueda solicitar.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Presentación del libro sobre trajes tradicionales de los croatas de Bosnia y Herzegovina en Split",
+    "t_hr": "U Etnografskom muzeju Split održano predstavljanje izdanja „Tradicijsko ruho od mora do Save“",
+    "who": "Hrvatska matica iseljenika – Podružnica Split (Hrvatska matica iseljenika – Podružnica Split)",
+    "amount": "",
+    "what": "La nota cuenta que el 25 de noviembre de 2026 se presentó en el Etnografski muzej de Split el libro «Tradicijsko ruho od mora do Save», de Marinko Jurić, sobre la indumentaria tradicional de los croatas de Bosnia y Herzegovina, junto con una muestra de fotos. La exposición quedó abierta hasta el 2 de diciembre de 2026 y el libro fue pensado como material de consulta para grupos folklóricos y personas interesadas en la vestimenta tradicional.",
+    "el": {
+     "ar": [
+      "no",
+      "No hay convocatoria que se pueda solicitar; solo se informa sobre un evento ya realizado."
+     ],
+     "cit": [
+      "no",
+      "No hay convocatoria que se pueda solicitar; solo se informa sobre un evento ya realizado."
+     ],
+     "res": [
+      "no",
+      "No hay trámite ni programa de residencia asociado a la nota."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/novosti/u-etnografskom-muzeju-split-odrzano-predstavljanje-izdanja-tradicijsko-ruho-od-mora-do-save/"
+    ],
+    "ai_generated": true,
+    "flag": "La nota es una crónica de un evento ya ocurrido (25 de noviembre de 2026), no una convocatoria; por eso relevante es false. La fecha 2 de diciembre de 2026 corresponde al cierre de la exposición, no a un plazo de postulación; deadline quedó en null. El título de t_hr se tomó del título del aviso, que es el título oficial de la nota en la fuente. Se ignoró el texto de la página que aparece como pie de foto y bloques de «Vezani sadržaj», por no ser parte de la nota."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=82208",
+   "link": "https://matis.hr/novosti/odrzana-iii-medunarodna-znanstveno-strucna-konferencija-kulturna-bastina-i-identitet-hrvata-u-bosni-i-hercegovini/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-05T14:33:37.998Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una crónica de una conferencia ya realizada, sin convocatoria ni ayuda que una persona o asociación pueda solicitar.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Conferencia sobre patrimonio cultural e identidad de los croatas en Bosnia y Herzegovina",
+    "t_hr": "Održana III. međunarodna znanstveno-stručna konferencija „Kulturna baština i identitet Hrvata u Bosni i Hercegovini“",
+    "who": "Institut za istraživanje migracija (Instituto de Investigación de Migraciones), junto con el Društvo za digitalizaciju tradicijske kulturne baštine",
+    "amount": "",
+    "what": "Crónica de la III. conferencia científica y profesional sobre patrimonio cultural e identidad de los croatas en Bosnia y Herzegovina, realizada el 26 y 27 de noviembre de 2026 en Široki Brijeg, con 43 trabajos presentados por participantes de seis países. Participaron también la Matica hrvatska iseljenika y otras instituciones, y se inauguró una exposición en el marco de las Jornadas de Preservación del Patrimonio Cultural Inmaterial de la región.",
+    "el": {
+     "ar": [
+      "no",
+      "No es una convocatoria abierta; el evento ya se realizó."
+     ],
+     "cit": [
+      "no",
+      "No es una convocatoria abierta; el evento ya se realizó."
+     ],
+     "res": [
+      "no",
+      "No es una convocatoria abierta; el evento ya se realizó."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/novosti/odrzana-iii-medunarodna-znanstveno-strucna-konferencija-kulturna-bastina-i-identitet-hrvata-u-bosni-i-hercegovini/"
+    ],
+    "ai_generated": true,
+    "flag": "Es una noticia sobre un evento pasado, no una convocatoria; se deja como no relevante. La fuente tiene partes repetidas (por ejemplo, la mención a Hrvatska matica iseljenika), pero no contiene instrucciones para el sistema."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  }
+ ]
+}

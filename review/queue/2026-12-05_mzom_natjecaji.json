@@ -1,0 +1,31 @@
+{
+ "source": "mzom_natjecaji",
+ "name": "Ministerio de Ciencia, Educación y Juventud (MZOM): becas y convocatorias (Natječaji)",
+ "detected_at": "2026-12-05",
+ "added": [
+  {
+   "guid": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/odluka-o-dodjeli-bespovratnih-sredstava-projektima-udruga-u-podrucju-izvaninstitucionalnoga-odgoja-i-obrazovanja-djece-i-mladih-u-skolskoj-godini-2026-2027/8220",
+   "title": "Odluka o dodjeli bespovratnih sredstava projektima udruga u području izvaninstitucionalnoga odgoja i obrazovanja djece i mladih u školskoj godini 2026./2027.",
+   "link": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/odluka-o-dodjeli-bespovratnih-sredstava-projektima-udruga-u-podrucju-izvaninstitucionalnoga-odgoja-i-obrazovanja-djece-i-mladih-u-skolskoj-godini-2026-2027/8220",
+   "published": "2026-12-04T09:24:46.000Z",
+   "summary": "Datum završetka natječaja: 21. kolovoza 2026."
+  },
+  {
+   "guid": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-iskaz-interesa-za-clanstvo-u-tematskim-inovacijskim-vijecima-tiv-ovima/8212",
+   "title": "Javni poziv za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (TIV-ovima)",
+   "link": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-iskaz-interesa-za-clanstvo-u-tematskim-inovacijskim-vijecima-tiv-ovima/8212",
+   "published": "2026-12-03T07:00:21.000Z",
+   "summary": "Rok: 17. prosinca 2026."
+  },
+  {
+   "guid": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-stipendije-rumunjske-u-akademskoj-godini-2027-2028/8206",
+   "title": "Natječaj za stipendije Rumunjske u akademskoj godini 2027./2028.",
+   "link": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-stipendije-rumunjske-u-akademskoj-godini-2027-2028/8206",
+   "published": "2026-11-30T13:16:41.000Z",
+   "summary": "Rok: 23. travnja 2027."
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": []
+}

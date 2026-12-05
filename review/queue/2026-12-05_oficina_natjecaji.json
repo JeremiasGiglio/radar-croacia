@@ -1,0 +1,17 @@
+{
+ "source": "oficina_natjecaji",
+ "name": "Oficina para los Croatas fuera de Croacia: convocatorias (Natječaji)",
+ "detected_at": "2026-12-05",
+ "added": [
+  {
+   "guid": "https://hrvatiizvanrh.gov.hr/natjecaji-574/obavijest-o-internim-oglasima/6587",
+   "title": "Obavijest o internim oglasima",
+   "link": "https://hrvatiizvanrh.gov.hr/natjecaji-574/obavijest-o-internim-oglasima/6587",
+   "published": "2026-12-04T13:53:06.000Z",
+   "summary": "Na temelju članka 7. stavka 2. Uredbe o postupku zapošljavanja u državnoj službi (Narodne novine, broj 124/2024 i 99/2026) Središnji državni ured za Hrvate izvan Republike Hrvatske objavljuje Obavijesti o internim oglasima."
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": []
+}
