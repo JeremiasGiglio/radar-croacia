@@ -4,6 +4,27 @@
  "url": "https://udruge.gov.hr/rss.aspx?ID=8",
  "items": [
   {
+   "guid": "https://udruge.gov.hr/vijesti/poziv-na-informativnu-radionicu-u-sklopu-27-poziva-sf-3-4-08-16-do-sf-3-4-08-42-za-tematske-mreze-za-drustveno-ekonomski-razvoj-u-zagrebu/6412",
+   "title": "Poziv na informativnu radionicu u sklopu 27 Poziva SF.3.4.08.16. do SF.3.4.08.42 za tematske mreže za društveno- ekonomski razvoj u Zagrebu",
+   "link": "https://udruge.gov.hr/vijesti/poziv-na-informativnu-radionicu-u-sklopu-27-poziva-sf-3-4-08-16-do-sf-3-4-08-42-za-tematske-mreze-za-drustveno-ekonomski-razvoj-u-zagrebu/6412",
+   "published": "2026-12-04T14:38:22.000Z",
+   "summary": "Radionica će se održati u petak, 11. prosinca 2026. od 14 do 16 sati u prostoru E.S.I.F. Ustanove, Amruševa 19, u Zagrebu."
+  },
+  {
+   "guid": "https://udruge.gov.hr/vijesti/ured-za-udruge-vlade-rh-objavio-27-poziva-na-dostavu-projektnih-prijedloga-za-tematske-mreze-za-drustveno-ekonomski-razvoj-esf/6411",
+   "title": "Ured za udruge Vlade RH objavio 27 Poziva na dostavu projektnih prijedloga za tematske mreže za društveno-ekonomski razvoj (ESF+)",
+   "link": "https://udruge.gov.hr/vijesti/ured-za-udruge-vlade-rh-objavio-27-poziva-na-dostavu-projektnih-prijedloga-za-tematske-mreze-za-drustveno-ekonomski-razvoj-esf/6411",
+   "published": "2026-12-04T14:32:24.000Z",
+   "summary": "Rok za prijavu do 2.veljače 2027."
+  },
+  {
+   "guid": "https://udruge.gov.hr/vijesti/odobreno-je-20-prijava-za-sufinanciranje-projekata-organizacija-civilnoga-drustva/6377",
+   "title": "Odobreno je 20 prijava za sufinanciranje projekata organizacija civilnoga društva",
+   "link": "https://udruge.gov.hr/vijesti/odobreno-je-20-prijava-za-sufinanciranje-projekata-organizacija-civilnoga-drustva/6377",
+   "published": "2026-12-01T14:35:10.000Z",
+   "summary": ""
+  },
+  {
    "guid": "https://udruge.gov.hr/vijesti/nacionalna-kontaktna-tocka-cerv-programa-na-konferenciji-centralizirani-instrumenti-i-programi-europske-unije/6376",
    "title": "Nacionalna kontaktna točka CERV programa na konferenciji „Centralizirani instrumenti i programi Europske unije“",
    "link": "https://udruge.gov.hr/vijesti/nacionalna-kontaktna-tocka-cerv-programa-na-konferenciji-centralizirani-instrumenti-i-programi-europske-unije/6376",
@@ -121,27 +142,6 @@
    "link": "https://udruge.gov.hr/vijesti/6345",
    "published": "2026-09-07T14:24:49.000Z",
    "summary": ""
-  },
-  {
-   "guid": "https://udruge.gov.hr/vijesti/otvoreno-je-javno-savjetovanje-o-nacrtu-pravila-za-sufinanciranje-projekata-organizacija-civilnoga-drustva-ugovorenih-u-okviru-programa-europske-unije-i-inozemnih-fondova-za-2026-godinu/6333",
-   "title": "Otvoreno je javno savjetovanje o Nacrtu Pravila za sufinanciranje projekata organizacija civilnoga društva ugovorenih u okviru programa Europske unije i inozemnih fondova za 2026. godinu",
-   "link": "https://udruge.gov.hr/vijesti/otvoreno-je-javno-savjetovanje-o-nacrtu-pravila-za-sufinanciranje-projekata-organizacija-civilnoga-drustva-ugovorenih-u-okviru-programa-europske-unije-i-inozemnih-fondova-za-2026-godinu/6333",
-   "published": "2026-08-07T12:23:07.000Z",
-   "summary": "Ured za udruge otvorio je javno savjetovanje o Nacrtu Pravila za sufinanciranje za 2026. godinu."
-  },
-  {
-   "guid": "https://udruge.gov.hr/vijesti/egso-nagrada-za-civilno-drustvo-2026-borba-protiv-siromastva-u-europskoj-uniji/6341",
-   "title": "EGSO nagrada za civilno društvo 2026. - ''Borba protiv siromaštva u Europskoj uniji''",
-   "link": "https://udruge.gov.hr/vijesti/egso-nagrada-za-civilno-drustvo-2026-borba-protiv-siromastva-u-europskoj-uniji/6341",
-   "published": "2026-08-06T05:53:09.000Z",
-   "summary": "Europski gospodarski i socijalni odbor (EGSO) 26. srpnja 2026. otvorio je prijave za 16. izdanje Nagrade za civilno društvo na temu &bdquo;Borba protiv siromaštva u Europskoj uniji."
-  },
-  {
-   "guid": "https://udruge.gov.hr/vijesti/dodijeljeno-deset-ugovora-vrijednih-gotovo-2-5-milijuna-eura-za-drustveno-korisno-ucenje-i-obrazovanje-za-odrzivi-razvoj/6331",
-   "title": "Dodijeljeno deset ugovora vrijednih gotovo 2,5 milijuna eura za društveno korisno učenje i obrazovanje za održivi razvoj",
-   "link": "https://udruge.gov.hr/vijesti/dodijeljeno-deset-ugovora-vrijednih-gotovo-2-5-milijuna-eura-za-drustveno-korisno-ucenje-i-obrazovanje-za-odrzivi-razvoj/6331",
-   "published": "2026-07-21T11:48:55.000Z",
-   "summary": "Novi projekti povezati će organizacije civilnoga društva, sveučilišta i škole u radu na konkretnim izazovima zajednice"
   }
  ]
 }

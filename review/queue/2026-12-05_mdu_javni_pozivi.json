@@ -1,0 +1,60 @@
+{
+ "source": "mdu_javni_pozivi",
+ "name": "Ministerio de Demografía e Inmigración (MDU): convocatorias (Javni pozivi)",
+ "detected_at": "2026-12-05",
+ "added": [
+  {
+   "guid": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "title": "Poziv za dodjelu bespovratnih sredstava „Projekti organizacija civilnog društva usmjerenih podršci roditeljstvu u 2027. godini\"",
+   "link": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "published": "2026-11-30T13:42:45.000Z",
+   "summary": ""
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": [
+  {
+   "guid": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "link": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-05T14:33:52.797Z",
+   "text_from": "página oficial",
+   "relevante": true,
+   "motivo_relevancia": "Solo pueden postularse organizaciones de la sociedad civil (udrugas, fundaciones y otras), así que una asociación de la diáspora con actividades de apoyo a la crianza en Croacia podría presentarse si cumple los requisitos.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Fondos para proyectos de organizaciones civiles de apoyo a la crianza (2027)",
+    "t_hr": "Projekti organizacija civilnog društva usmjerenih podršci roditeljstvu u 2027. godini",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "",
+    "what": "Convocatoria de subsidios no reembolsables para proyectos de organizaciones de la sociedad civil que apoyen la crianza con servicios de apoyo activo fuera de las instituciones en comunidades locales de Croacia. Pueden postularse udrugas, fundaciones, comunidades religiosas y personas jurídicas de la Iglesia católica, con socios posibles como sindicatos, municipios o instituciones públicas. La duración del proyecto debe ser de entre 6 y 12 meses.",
+    "el": {
+     "ar": [
+      "no",
+      "Solo pueden postular organizaciones de la sociedad civil; una persona a título individual no es elegible."
+     ],
+     "cit": [
+      "no",
+      "Solo pueden postular organizaciones de la sociedad civil; una persona a título individual no es elegible."
+     ],
+     "res": [
+      "no",
+      "Solo pueden postular organizaciones de la sociedad civil; una persona a título individual no es elegible."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721"
+    ],
+    "ai_generated": true,
+    "deadline": "2027-01-08T23:59:00+01:00",
+    "flag": "Confirmar si el monto mínimo y máximo de 6.000 y 20.000 euros se aplica por proyecto; la fuente no lo dice con claridad. Confirmar si la asociación debe estar registrada o tener sede en Croacia; la fuente no lo dice expresamente, pero el objetivo es apoyar comunidades locales croatas. El aviso no define cuánto cubre la convocatoria por proyecto ni la proporción de cofinanciamiento; revisar las Upute za prijavitelje. La fuente incluye una orden o pedido de incluir enlaces (aplicación eprijave-mindu.gov.hr); no se incluyó enlace según las reglas. Revisar la vigencia de la publicación: la fuente indica que la convocatoria abrió el 30 de noviembre de 2026. Se borró el monto «€1.200.000,00 en total para toda la convocatoria; mínimo €6.000,00 y máximo €20.000,00 (la fuente no aclara si son por proyecto)»: no aparece textual en la fuente. Revisar el PDF de la convocatoria."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": "do 8. siječnja 2027. godine do 16:00 sati"
+   }
+  }
+ ]
+}

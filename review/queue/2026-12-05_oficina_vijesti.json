@@ -1,0 +1,24 @@
+{
+ "source": "oficina_vijesti",
+ "name": "Oficina para los Croatas fuera de Croacia: novedades (Vijesti)",
+ "detected_at": "2026-12-05",
+ "added": [
+  {
+   "guid": "https://hrvatiizvanrh.gov.hr/vijesti/obavijest-o-internim-oglasima-6588/6588",
+   "title": "Obavijest o internim oglasima",
+   "link": "https://hrvatiizvanrh.gov.hr/vijesti/obavijest-o-internim-oglasima-6588/6588",
+   "published": "2026-12-04T14:03:24.000Z",
+   "summary": "Na temelju članka 7. stavka 2. Uredbe o postupku zapošljavanja u državnoj službi (Narodne novine, broj 124/2024 i 99/2026) Središnji državni ured za Hrvate izvan Republike Hrvatske objavljuje Obavijesti o internim oglasima."
+  },
+  {
+   "guid": "https://hrvatiizvanrh.gov.hr/vijesti/vlada-republike-hrvatske-nastavlja-jacati-odnose-i-suradnju-te-pruzati-snaznu-potporu-hrvatima-izvan-republike-hrvatske-6586/6586",
+   "title": "Vlada Republike Hrvatske nastavlja jačati odnose i suradnju te pružati snažnu potporu Hrvatima izvan Republike Hrvatske",
+   "link": "https://hrvatiizvanrh.gov.hr/vijesti/vlada-republike-hrvatske-nastavlja-jacati-odnose-i-suradnju-te-pruzati-snaznu-potporu-hrvatima-izvan-republike-hrvatske-6586/6586",
+   "published": "2026-12-04T13:13:16.000Z",
+   "summary": "Na 231. sjednici Vlada Republike Hrvatske donijela odluke koje unapređuju položaj i kvalitetu života, doprinose očuvanju i njegovanju nacionalnog identiteta, hrvatskog jezika, kulturnog stvaralaštva i baštine te utječu na jačanje povezanosti Hrvata izvan Republike Hrvatske s Hrvatskom."
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": []
+}
