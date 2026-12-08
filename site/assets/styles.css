@@ -1245,6 +1245,7 @@ header.mini .checker {
   padding: 0;
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 12px;
 }
 .colab-lista a {
@@ -1264,6 +1265,11 @@ header.mini .checker {
   width: 220px;
   max-width: 100%;
   height: auto;
+}
+/* ZL-201: un logo casi cuadrado se mide por alto, para que no quede más grande que los apaisados. */
+.colab-lista img.colab-alto {
+  width: auto;
+  height: 100px;
 }
 
 /* ---------- ZL-193: auditoría del 27/11 ---------- */
