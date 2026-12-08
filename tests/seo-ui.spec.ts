@@ -319,14 +319,27 @@ test("capturas de la portada (escritorio y celular)", async ({ page }, info) => 
   });
 });
 
-test("Colaboradores: el logo de la Cámara de Comercio Colombia - Croacia lleva a su web oficial", async ({ page }) => {
+test("Colaboradores: cada logo (Cámara de Comercio Colombia - Croacia y Lika Resonance) lleva a su web", async ({
+  page,
+}) => {
   await cargar(page);
-  const a = page.locator(".colab a");
-  await expect(a).toHaveCount(1);
-  await expect(a).toHaveAttribute("href", "https://camaracolombiacroacia.org/");
-  await expect(a).toHaveAttribute("rel", /noopener/);
-  const img = a.locator("img");
-  await expect(img).toHaveAttribute("alt", "Cámara de Comercio Colombia - Croacia");
-  await img.scrollIntoViewIfNeeded();
-  await expect.poll(() => img.evaluate((i) => (i as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+  // ZL-201: dos colaboradores, cada uno con su web y su logo.
+  const colaboradores = [
+    { href: "https://camaracolombiacroacia.org/", alt: "Cámara de Comercio Colombia - Croacia" },
+    { href: "https://likaresonance.com/", alt: "Lika Resonance" },
+  ];
+  await expect(page.locator(".colab a")).toHaveCount(colaboradores.length);
+  const altos: number[] = [];
+  for (const [i, c] of colaboradores.entries()) {
+    const a = page.locator(".colab a").nth(i);
+    await expect(a).toHaveAttribute("href", c.href);
+    await expect(a).toHaveAttribute("rel", /noopener/);
+    const img = a.locator("img");
+    await expect(img).toHaveAttribute("alt", c.alt);
+    await img.scrollIntoViewIfNeeded();
+    await expect.poll(() => img.evaluate((el) => (el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+    altos.push((await img.boundingBox())!.height);
+  }
+  // Ningún logo queda mucho más alto que el otro.
+  expect(Math.max(...altos) / Math.min(...altos)).toBeLessThan(1.6);
 });
