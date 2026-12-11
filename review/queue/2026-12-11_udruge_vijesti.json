@@ -1,0 +1,38 @@
+{
+ "source": "udruge_vijesti",
+ "name": "Oficina para las Asociaciones del Gobierno (Ured za udruge): novedades y convocatorias (Vijesti)",
+ "detected_at": "2026-12-11",
+ "added": [
+  {
+   "guid": "https://udruge.gov.hr/vijesti/webinar-o-pravu-na-pristup-informacijama-za-predstavnike-udruga/6413",
+   "title": "Webinar o pravu na pristup informacijama za predstavnike udruga",
+   "link": "https://udruge.gov.hr/vijesti/webinar-o-pravu-na-pristup-informacijama-za-predstavnike-udruga/6413",
+   "published": "2026-12-07T12:19:19.000Z",
+   "summary": "Ured povjerenice za informiranje poziva organizacije civilnog društva na webinar o ostvarivanju prava na pristup informacijama koji će se održati u četvrtak, 10. prosinca 2026., s početkom u 10:00 sati."
+  },
+  {
+   "guid": "https://udruge.gov.hr/vijesti/vazno-prijave-samo-moguce-online-poziv-na-informativnu-radionicu-u-sklopu-27-poziva-sf-3-4-08-16-do-sf-3-4-08-42-za-tematske-mreze-za-drustveno-ekonomski-razvoj-u-zagrebu/6412",
+   "title": "Važno! prijave samo moguće online Poziv na informativnu radionicu u sklopu 27 Poziva SF.3.4.08.16. do SF.3.4.08.42 za tematske mreže za društveno- ekonomski razvoj u Zagrebu",
+   "link": "https://udruge.gov.hr/vijesti/vazno-prijave-samo-moguce-online-poziv-na-informativnu-radionicu-u-sklopu-27-poziva-sf-3-4-08-16-do-sf-3-4-08-42-za-tematske-mreze-za-drustveno-ekonomski-razvoj-u-zagrebu/6412",
+   "published": "2026-12-04T14:38:22.000Z",
+   "summary": "Radionica će se održati u petak, 11. prosinca 2026. od 14 do 16 sati u prostoru E.S.I.F. Ustanove, Amruševa 19, u Zagrebu."
+  },
+  {
+   "guid": "https://udruge.gov.hr/vijesti/ured-za-udruge-vlade-rh-objavio-27-poziva-na-dostavu-projektnih-prijedloga-za-tematske-mreze-za-drustveno-ekonomski-razvoj-esf/6411",
+   "title": "Ured za udruge Vlade RH objavio 27 Poziva na dostavu projektnih prijedloga za tematske mreže za društveno-ekonomski razvoj (ESF+)",
+   "link": "https://udruge.gov.hr/vijesti/ured-za-udruge-vlade-rh-objavio-27-poziva-na-dostavu-projektnih-prijedloga-za-tematske-mreze-za-drustveno-ekonomski-razvoj-esf/6411",
+   "published": "2026-12-04T14:32:24.000Z",
+   "summary": "Rok za prijavu do 2.veljače 2027."
+  },
+  {
+   "guid": "https://udruge.gov.hr/vijesti/odobreno-je-20-prijava-za-sufinanciranje-projekata-organizacija-civilnoga-drustva/6377",
+   "title": "Odobreno je 20 prijava za sufinanciranje projekata organizacija civilnoga društva",
+   "link": "https://udruge.gov.hr/vijesti/odobreno-je-20-prijava-za-sufinanciranje-projekata-organizacija-civilnoga-drustva/6377",
+   "published": "2026-12-01T14:35:10.000Z",
+   "summary": ""
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": []
+}
