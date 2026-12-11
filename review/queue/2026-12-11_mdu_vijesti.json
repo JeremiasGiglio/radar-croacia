@@ -1,0 +1,561 @@
+{
+ "source": "mdu_vijesti",
+ "name": "Ministerio de Demografía e Inmigración (MDU): novedades (Vijesti)",
+ "detected_at": "2026-12-11",
+ "added": [
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/odrzan-dan-stipendista-u-croaticumu/7738",
+   "title": "Održan Dan stipendista u Croaticumu",
+   "link": "https://mdu.gov.hr/vijesti-4693/odrzan-dan-stipendista-u-croaticumu/7738",
+   "published": "2026-12-11T14:24:39.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministarstvo-demografije-i-useljenistva-dodijelilo-ugovore-za-kupnju-vozila-za-viseclane-obitelji/7737",
+   "title": "Ministarstvo demografije i useljeništva dodijelilo ugovore za kupnju vozila za višečlane obitelji",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministarstvo-demografije-i-useljenistva-dodijelilo-ugovore-za-kupnju-vozila-za-viseclane-obitelji/7737",
+   "published": "2026-12-11T14:13:04.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-svecanom-obiljezavanju-dana-fakulteta-hrvatskih-studija/7736",
+   "title": "Ministar Šipić na svečanom obilježavanju Dana Fakulteta hrvatskih studija",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-svecanom-obiljezavanju-dana-fakulteta-hrvatskih-studija/7736",
+   "published": "2026-12-09T15:14:57.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-saboru-predstavio-izmjene-zakona-o-rodiljnim-i-roditeljskim-potporama-podrska-obiteljima-i-djeci-mora-biti-iznad-politickih-razlika/7734",
+   "title": "Ministar Šipić u Saboru predstavio izmjene Zakona o rodiljnim i roditeljskim potporama: „Podrška obiteljima i djeci mora biti iznad političkih razlika“",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-saboru-predstavio-izmjene-zakona-o-rodiljnim-i-roditeljskim-potporama-podrska-obiteljima-i-djeci-mora-biti-iznad-politickih-razlika/7734",
+   "published": "2026-12-08T13:34:01.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/drzavna-tajnica-blazanovic-na-danu-grada-krapine/7733",
+   "title": "Državna tajnica Blažanović na Danu grada Krapine",
+   "link": "https://mdu.gov.hr/vijesti-4693/drzavna-tajnica-blazanovic-na-danu-grada-krapine/7733",
+   "published": "2026-12-07T19:14:15.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/otvoren-natjecaj-poslodavac-prijatelj-obitelji-prijave-do-8-veljace-2027/7732",
+   "title": "Otvoren natječaj „Poslodavac prijatelj obitelji“ – prijave do 8. veljače 2027.",
+   "link": "https://mdu.gov.hr/vijesti-4693/otvoren-natjecaj-poslodavac-prijatelj-obitelji-prijave-do-8-veljace-2027/7732",
+   "published": "2026-12-07T08:47:03.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-krstenju-sedmog-djeteta-obitelji-balajic-svako-dijete-dar-je-i-blagoslov-a-obitelj-nase-najvece-bogatstvo/7730",
+   "title": "Ministar Šipić na krštenju sedmog djeteta obitelji Balajić: Svako dijete dar je i blagoslov, a obitelj naše najveće bogatstvo",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-krstenju-sedmog-djeteta-obitelji-balajic-svako-dijete-dar-je-i-blagoslov-a-obitelj-nase-najvece-bogatstvo/7730",
+   "published": "2026-12-06T14:10:48.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-proloscu-i-runovicima-ulaganje-u-djecu-i-obitelji-ulaganje-je-u-buducnost-imotskog-kraja/7729",
+   "title": "Ministar Šipić u Prološcu i Runovićima: Ulaganje u djecu i obitelji ulaganje je u budućnost Imotskog kraja",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-proloscu-i-runovicima-ulaganje-u-djecu-i-obitelji-ulaganje-je-u-buducnost-imotskog-kraja/7729",
+   "published": "2026-12-04T15:22:34.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-otvaranju-6-dana-poljoprivrede-ribarstva-i-sumarstva-barac-zivot-na-selu-mora-biti-stvar-izbora-i-prilike-a-ne-odricanja/7728",
+   "title": "Ministar Šipić na otvaranju 6. dana poljoprivrede, ribarstva i šumarstva, Barać: Život na selu mora biti stvar izbora i prilike, a ne odricanja",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-otvaranju-6-dana-poljoprivrede-ribarstva-i-sumarstva-barac-zivot-na-selu-mora-biti-stvar-izbora-i-prilike-a-ne-odricanja/7728",
+   "published": "2026-12-03T15:06:12.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/otvoreni-sajmovi-croagro-i-sajam-hrane-i-zdravog-zivljenja-poljoprivreda-i-ruralni-razvoj-vazni-su-za-demografsku-buducnost-hrvatske/7727",
+   "title": "Otvoreni sajmovi CROAGRO i Sajam hrane i zdravog življenja – poljoprivreda i ruralni razvoj važni su za demografsku budućnost Hrvatske",
+   "link": "https://mdu.gov.hr/vijesti-4693/otvoreni-sajmovi-croagro-i-sajam-hrane-i-zdravog-zivljenja-poljoprivreda-i-ruralni-razvoj-vazni-su-za-demografsku-buducnost-hrvatske/7727",
+   "published": "2026-12-03T12:23:52.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/provjerite-svoje-podatke-prvenstveno-korisnici-doplatka-za-djecu/7726",
+   "title": "Provjerite svoje podatke, prvenstveno korisnici doplatka za djecu",
+   "link": "https://mdu.gov.hr/vijesti-4693/provjerite-svoje-podatke-prvenstveno-korisnici-doplatka-za-djecu/7726",
+   "published": "2026-12-03T08:21:13.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/sipic-povratak-hrvatskog-iseljenistva-nije-samo-pitanje-trzista-rada-nego-pitanje-buducnosti-hrvatske/7725",
+   "title": "Šipić: Povratak hrvatskog iseljeništva nije samo pitanje tržišta rada, nego pitanje budućnosti Hrvatske",
+   "link": "https://mdu.gov.hr/vijesti-4693/sipic-povratak-hrvatskog-iseljenistva-nije-samo-pitanje-trzista-rada-nego-pitanje-buducnosti-hrvatske/7725",
+   "published": "2026-12-02T19:00:20.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/1-2-milijuna-eura-za-projekte-udruga-koje-podrzavaju-roditelje/7722",
+   "title": "1,2 milijuna eura za projekte udruga koje podržavaju roditelje",
+   "link": "https://mdu.gov.hr/vijesti-4693/1-2-milijuna-eura-za-projekte-udruga-koje-podrzavaju-roditelje/7722",
+   "published": "2026-11-30T14:29:15.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-krstenju-malene-rafaele-papik-u-sivericu/7718",
+   "title": "Ministar Šipić na krštenju malene Rafaele Papik u Siveriću",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-krstenju-malene-rafaele-papik-u-sivericu/7718",
+   "published": "2026-11-28T16:15:50.000Z",
+   "summary": ""
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": [
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/odrzan-dan-stipendista-u-croaticumu/7738",
+   "link": "https://mdu.gov.hr/vijesti-4693/odrzan-dan-stipendista-u-croaticumu/7738",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-11T22:08:30.712Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una nota sobre un encuentro de becarios ya realizado y no describe ninguna convocatoria abierta a la que una persona o asociación pueda postularse.",
+   "ficha": {
+    "cat": "beca",
+    "t": "Día de becarios en Croaticum",
+    "t_hr": "Održan Dan stipendista u Croaticumu",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva), junto con Croaticum, Centro para el croata como lengua extranjera y segunda lengua",
+    "amount": "",
+    "what": "La nota cuenta que se realizó el Día de becarios en la Facultad de Filosofía de la Universidad de Zagreb, organizado por Croaticum y el Ministerio. Según el texto, se entregaron 700 becas para aprender croata a personas emigradas de origen croata, y el programa lo presentaron los propios estudiantes. No es un llamado a postularse.",
+    "el": {
+     "ar": [
+      "no",
+      "La nota no describe una convocatoria abierta para personas que viven fuera de Croacia sin ciudadanía."
+     ],
+     "cit": [
+      "no",
+      "La nota no describe una convocatoria abierta para personas que viven fuera de Croacia con ciudadanía."
+     ],
+     "res": [
+      "no",
+      "La nota no menciona residencia de diáspora ni una convocatoria para personas que viven en Croacia."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/vijesti-4693/odrzan-dan-stipendista-u-croaticumu/7738"
+    ],
+    "ai_generated": true,
+    "flag": "La fuente informa sobre un evento ya realizado con becarios de 700 becas entregadas; no hay convocatoria, plazo ni monto para revisar. Si el Ministerio publica una convocatoria de becas de croata para la diáspora, conviene fichar esa convocatoria por separado."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministarstvo-demografije-i-useljenistva-dodijelilo-ugovore-za-kupnju-vozila-za-viseclane-obitelji/7737",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministarstvo-demografije-i-useljenistva-dodijelilo-ugovore-za-kupnju-vozila-za-viseclane-obitelji/7737",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-11T22:08:44.132Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es la noticia de contratos ya entregados a 308 familias con cuatro o más hijos en una convocatoria cerrada, sin una convocatoria abierta para la diáspora.",
+   "ficha": {
+    "cat": "res",
+    "t": "Ayuda para comprar vehículo de 7 o más plazas para familias numerosas",
+    "t_hr": "Ministarstvo demografije i useljeništva dodijelilo ugovore za kupnju vozila za višečlane obitelji",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "Hasta 15.000 euros por vehículo (50 % del precio con IVA)",
+    "what": "El Ministerio entregó contratos de ayuda para comprar un vehículo con al menos 7 plazas a familias con cuatro o más hijos biológicos o adoptados que viven en Croacia. La ayuda cubre el 50 % del precio con IVA, hasta 15.000 euros, y el vehículo puede ser nuevo o usado. El programa se hizo en colaboración con la Fundación Hrvatska za djecu.",
+    "el": {
+     "ar": [
+      "no",
+      "La ayuda es para padres con cuatro o más hijos y la fuente no dice que una persona fuera de Croacia pueda postularse."
+     ],
+     "cit": [
+      "no",
+      "La fuente no prevé postulación desde el exterior y la ronda de contratos ya se entregó."
+     ],
+     "res": [
+      "cond",
+      "Sería para familias que viven en Croacia, pero la fuente no aclara qué tipo de residencia se exige."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/vijesti-4693/ministarstvo-demografije-i-useljenistva-dodijelilo-ugovore-za-kupnju-vozila-za-viseclane-obitelji/7737"
+    ],
+    "ai_generated": true,
+    "flag": "La noticia es sobre la entrega de contratos a beneficiarios de una ronda ya cerrada; no figura una fecha de cierre ni una convocatoria abierta. La categoría 'res' es la más cercana, pero el programa no encaja del todo en ninguna de las categorías; conviene revisarla. Hay dos cifras distintas: 2,2 millones de euros asignados inicialmente y 4,4 millones propuestos por el Gobierno. Confirmar cuál es el total de la convocatoria. La fuente menciona 6 millones de euros para el año siguiente y que la ayuda seguirá como medida permanente, pero no hay convocatoria confirmada; no conviene presentarlo como abierto. La fuente no dice si la ayuda exige residencia en Croacia ni cómo se acredita; confirmar antes de decidir la elegibilidad de residentes en Croacia con residencia de diáspora. No se encontraron instrucciones dentro de la fuente que haya que ignorar."
+   },
+   "citas": {
+    "amount": "Potpora pokriva 50 posto cijene vozila s PDV-om, a najviše 15.000 eura.",
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-svecanom-obiljezavanju-dana-fakulteta-hrvatskih-studija/7736",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-svecanom-obiljezavanju-dana-fakulteta-hrvatskih-studija/7736",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-11T22:08:54.273Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una noticia sobre un acto de celebración sin convocatoria, beca ni programa que las personas descendientes de croatas o las asociaciones puedan aprovechar.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Acto por el Día de la Facultad de Estudios Croatas",
+    "t_hr": "Ministar Šipić na svečanom obilježavanju Dana Fakulteta hrvatskih studija",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "",
+    "what": "Es una nota sobre la celebración del Día de la Facultad de Estudios Croatas de la Universidad de Zagreb, a la que asistieron el ministro Ivan Šipić y el secretario de Estado Mladen Barać. Durante el acto se entregaron premios a estudiantes y personal, y el ministro habló sobre la importancia de que los jóvenes se formen y se queden en Croacia.",
+    "el": {
+     "ar": [
+      "no",
+      "La fuente no describe ninguna convocatoria ni programa al que una persona pueda postularse."
+     ],
+     "cit": [
+      "no",
+      "La fuente no describe ninguna convocatoria ni programa al que una persona pueda postularse."
+     ],
+     "res": [
+      "no",
+      "La fuente no trata sobre residencia ni trámites de diáspora."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-svecanom-obiljezavanju-dana-fakulteta-hrvatskih-studija/7736"
+    ],
+    "ai_generated": true,
+    "flag": "Es una noticia de evento, no un aviso de convocatoria; conviene no publicarla como oportunidad. El título del aviso y el de la página coinciden en lo sustancial; se tomó el título de la página como t_hr. La categoría 'proy' se eligió solo porque el enum exige una; no corresponde a un proyecto real. Fecha de publicación 2026-12-09 según el aviso; la página indica 09.12.2026."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-saboru-predstavio-izmjene-zakona-o-rodiljnim-i-roditeljskim-potporama-podrska-obiteljima-i-djeci-mora-biti-iznad-politickih-razlika/7734",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-saboru-predstavio-izmjene-zakona-o-rodiljnim-i-roditeljskim-potporama-podrska-obiteljima-i-djeci-mora-biti-iznad-politickih-razlika/7734",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-11T22:09:08.334Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una noticia sobre un proyecto de ley en el Parlamento, no una convocatoria abierta a la que una persona o asociación pueda postularse.",
+   "ficha": {
+    "cat": "res",
+    "t": "Propuesta para subir la ayuda por nacimiento de hijo en Croacia",
+    "t_hr": "Ministar Šipić u Saboru predstavio izmjene Zakona o rodiljnim i roditeljskim potporama: „Podrška obiteljima i djeci mora biti iznad političkih razlika“",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "803,42 euros por recién nacido (propuesta, aún no aprobada; antes 618,02 euros)",
+    "what": "El ministro Ivan Šipić presentó en el Parlamento croata un proyecto de ley para subir de 618,02 a 803,42 euros la ayuda única por cada recién nacido, con aplicación prevista desde el 1 de enero de 2027. La noticia también anuncia una futura ley sobre el subsidio por hijo, pero no describe requisitos para personas que viven fuera de Croacia.",
+    "el": {
+     "ar": [
+      "cond",
+      "La nota no dice si la ayuda por nacimiento alcanza a personas que viven fuera de Croacia sin ciudadanía."
+     ],
+     "cit": [
+      "cond",
+      "La nota no dice si la ayuda por nacimiento alcanza a personas que viven fuera de Croacia con ciudadanía."
+     ],
+     "res": [
+      "cond",
+      "La nota no menciona la residencia de diáspora (art. 79.a) ni los requisitos de residencia para esta ayuda."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-saboru-predstavio-izmjene-zakona-o-rodiljnim-i-roditeljskim-potporama-podrska-obiteljima-i-djeci-mora-biti-iznad-politickih-razlika/7734"
+    ],
+    "ai_generated": true,
+    "flag": "Es una noticia sobre un proyecto de ley (Konačni prijedlog) presentado en el Parlamento; el monto todavía no está aprobado y debe confirmarse la versión final. La fecha 1 de enero de 2027 es la fecha de aplicación prevista, no un plazo de cierre; no hay plazo de postulación en la fuente. Habría que revisar el texto de la ley para saber si la ayuda por nacimiento exige residencia en Croacia o cierto vínculo con el sistema de seguridad social. La nota menciona un cambio para la ayuda por hijo adoptado (plazo de seis meses), pero no es relevante para la diáspora en esta noticia. Se revisó la fuente: no contiene instrucciones dirigidas al sistema."
+   },
+   "citas": {
+    "amount": "s dosadašnjih 618,02 na 803,42 eura",
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/drzavna-tajnica-blazanovic-na-danu-grada-krapine/7733",
+   "link": "https://mdu.gov.hr/vijesti-4693/drzavna-tajnica-blazanovic-na-danu-grada-krapine/7733",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-11T22:09:18.571Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una noticia sobre una visita oficial y fondos ya asignados a Krapina, sin una convocatoria abierta a la que una persona o asociación de la diáspora pueda postularse.",
+   "ficha": {
+    "cat": "loc",
+    "t": "Visita de la secretaria de Estado a la Fiesta de la ciudad de Krapina",
+    "t_hr": "Državna tajnica Blažanović na Danu grada Krapine",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "",
+    "what": "La secretaria de Estado Danijela Blažanović asistió a la fiesta de la ciudad de Krapina y repasó la cooperación con el municipio, que incluye fondos ya otorgados para jardines infantiles, plazas de juegos y un proyecto musical escolar. La nota anuncia que en 2027 habrá una nueva convocatoria pública para plazas de juegos infantiles, pero no da fecha ni detalles de postulación.",
+    "el": {
+     "ar": [
+      "no",
+      "No hay una convocatoria abierta para postularse; los montos mencionados son asignaciones ya hechas al municipio."
+     ],
+     "cit": [
+      "no",
+      "No hay una convocatoria abierta para postularse; los montos mencionados son asignaciones ya hechas al municipio."
+     ],
+     "res": [
+      "no",
+      "La nota no describe ningún trámite ni beneficio de residencia de diáspora."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/vijesti-4693/drzavna-tajnica-blazanovic-na-danu-grada-krapine/7733"
+    ],
+    "ai_generated": true,
+    "flag": "La nota menciona una futura convocatoria pública de 2027 para plazas de juegos infantiles, sin fecha ni requisitos; conviene revisar el sitio del ministerio cuando se publique para cargar una ficha propia. Los montos de 148.000 y 35.000 euros son fondos ya otorgados al municipio y a un proyecto escolar, no el monto de un programa para postulantes, por eso amount quedó en null. No hay ninguna instrucción dentro de la fuente que haya que ignorar."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/otvoren-natjecaj-poslodavac-prijatelj-obitelji-prijave-do-8-veljace-2027/7732",
+   "link": "https://mdu.gov.hr/vijesti-4693/otvoren-natjecaj-poslodavac-prijatelj-obitelji-prijave-do-8-veljace-2027/7732",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-11T22:09:30.988Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es un reconocimiento para empleadores ya registrados en Croacia, sin beneficio económico directo para personas o asociaciones de la diáspora que no tengan una empresa u obrt inscripto allí.",
+   "ficha": {
+    "cat": "emp",
+    "t": "Empleador amigo de la familia (reconocimiento 2026)",
+    "t_hr": "Otvoren natječaj „Poslodavac prijatelj obitelji“ – prijave do 8. veljače 2027.",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "",
+    "what": "Convocatoria para premiar a empresas y obrti que facilitan a sus empleados compatibilizar el trabajo con la vida familiar, con cuatro categorías según tamaño: micro, pequeña, mediana y grande. Pueden postularse sociedades inscriptas en el Registro de Sociedades y obrti inscriptos en el Registro de Obrti de Croacia, al día con impuestos y aportes de jubilación y salud. Las presentaciones se hacen por un formulario en línea del ministerio.",
+    "el": {
+     "ar": [
+      "no",
+      "Solo pueden postularse empresas u obrti inscriptos en Croacia y al día con sus obligaciones, no personas que viven fuera del país."
+     ],
+     "cit": [
+      "no",
+      "Solo pueden postularse empresas u obrti inscriptos en Croacia y al día con sus obligaciones, no personas que viven fuera del país."
+     ],
+     "res": [
+      "cond",
+      "Solo podría aplicar si la persona con residencia de diáspora en Croacia tiene una empresa u obrt inscripto y al día con sus obligaciones."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/vijesti-4693/otvoren-natjecaj-poslodavac-prijatelj-obitelji-prijave-do-8-veljace-2027/7732"
+    ],
+    "ai_generated": true,
+    "deadline": "2027-02-08T23:59:00+01:00",
+    "flag": "La fuente no dice que haya un monto ni premio económico; confirmar si el reconocimiento tiene algún beneficio asociado. Confirmar si una persona con residencia de diáspora en Croacia que sea titular de un obrt inscripto podría postularse; de ser así, considerar marcar relevante como true. La fuente indica que no pueden postularse empresas que ya recibieron el reconocimiento en 2025; no se aclara si eso también aplica a otros años."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": "Natječaj je otvoren od 7. prosinca 2026. do 8. veljače 2027."
+   }
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-krstenju-sedmog-djeteta-obitelji-balajic-svako-dijete-dar-je-i-blagoslov-a-obitelj-nase-najvece-bogatstvo/7730",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-krstenju-sedmog-djeteta-obitelji-balajic-svako-dijete-dar-je-i-blagoslov-a-obitelj-nase-najvece-bogatstvo/7730",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-11T22:09:40.159Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una nota de prensa sobre un bautismo al que asistió el ministro, sin ninguna convocatoria, beca, ayuda ni programa que una persona o asociación de la diáspora pueda aprovechar.",
+   "ficha": {
+    "cat": "proy",
+    "t": "El ministro Šipić en el bautismo del séptimo hijo de la familia Balajić",
+    "t_hr": "Ministar Šipić na krštenju sedmog djeteta obitelji Balajić: Svako dijete dar je i blagoslov, a obitelj naše najveće bogatstvo",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "",
+    "what": "Noticia en la que el ministro Ivan Šipić asiste al bautismo de Eni, séptima hija de la familia Balajić, en Karakašica. El texto habla de la importancia de la familia y la natalidad, pero no describe ningún programa ni ayuda que se pueda solicitar.",
+    "el": {
+     "ar": [
+      "no",
+      "La nota no describe ninguna convocatoria ni ayuda que se pueda solicitar desde fuera de Croacia."
+     ],
+     "cit": [
+      "no",
+      "La nota no describe ninguna convocatoria ni ayuda que se pueda solicitar desde fuera de Croacia."
+     ],
+     "res": [
+      "no",
+      "La nota no menciona residencia de diáspora ni trámites relacionados."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-krstenju-sedmog-djeteta-obitelji-balajic-svako-dijete-dar-je-i-blagoslov-a-obitelj-nase-najvece-bogatstvo/7730"
+    ],
+    "ai_generated": true,
+    "flag": "Es una noticia sin convocatoria. Conviene confirmar si corresponde cargarla en el Radar o descartarla. La categoría 'proy' se eligió solo para completar el campo, porque ninguna categoría describe una nota de prensa. No aplica a ningún programa. El título del metadato (Ministar Šipić na krštenju...) coincide con el título de la página; no hay discrepancias. La fuente no contiene instrucciones dirigidas al agente; el texto es solo contenido informativo."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-proloscu-i-runovicima-ulaganje-u-djecu-i-obitelji-ulaganje-je-u-buducnost-imotskog-kraja/7729",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-proloscu-i-runovicima-ulaganje-u-djecu-i-obitelji-ulaganje-je-u-buducnost-imotskog-kraja/7729",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-11T22:09:49.888Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una noticia sobre una visita ministerial y gastos ya realizados, sin convocatoria a la que una persona o asociación pueda postularse.",
+   "ficha": {
+    "cat": "loc",
+    "t": "Visita del ministro Šipić a Proložac y Runovići: inversiones en niños y familias",
+    "t_hr": "Ministar Šipić u Prološcu i Runovićima: Ulaganje u djecu i obitelji ulaganje je u budućnost Imotskog kraja",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "",
+    "what": "Es una nota de prensa sobre la visita del ministro Ivan Šipić a los municipios de Proložac y Runovići, en el Imotski kraj. Informa que el ministerio destinó recursos en 2025 y 2026 para un jardín infantil, juegos infantiles y programas para niños y familias en esas localidades. No abre ninguna convocatoria ni programa para postularse.",
+    "el": {
+     "ar": [
+      "no",
+      "No hay convocatoria ni programa al que postularse desde el exterior."
+     ],
+     "cit": [
+      "no",
+      "No hay convocatoria ni programa al que postularse con ciudadanía croata."
+     ],
+     "res": [
+      "no",
+      "La nota no describe ninguna ayuda para residentes en Croacia."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-proloscu-i-runovicima-ulaganje-u-djecu-i-obitelji-ulaganje-je-u-buducnost-imotskog-kraja/7729"
+    ],
+    "ai_generated": true,
+    "flag": "La fuente es una noticia sobre visita y gastos ya ejecutados, no una convocatoria; se marcó como no relevante. Las cifras de casi 300 mil euros en Proložac y más de 126 mil euros en Runovići son montos ejecutados en 2025 y 2026, no el monto de una convocatoria, por eso amount quedó en null. Si el ministerio publica un llamado relacionado (por ejemplo, para asociaciones o programas municipales de familia), conviene cargarlo como ficha aparte."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-otvaranju-6-dana-poljoprivrede-ribarstva-i-sumarstva-barac-zivot-na-selu-mora-biti-stvar-izbora-i-prilike-a-ne-odricanja/7728",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-otvaranju-6-dana-poljoprivrede-ribarstva-i-sumarstva-barac-zivot-na-selu-mora-biti-stvar-izbora-i-prilike-a-ne-odricanja/7728",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-11T22:10:02.466Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una noticia sobre la apertura de una feria y declaraciones de funcionarios, sin convocatoria abierta para descendientes de croatas ni para asociaciones de la diáspora.",
+   "ficha": {
+    "cat": "loc",
+    "t": "Medidas del Ministerio de Demografía para la vida en el campo (noticia)",
+    "t_hr": "Ministar Šipić na otvaranju 6. dana poljoprivrede, ribarstva i šumarstva, Barać: Život na selu mora biti stvar izbora i prilike, a ne odricanja",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "",
+    "what": "Es una noticia sobre la apertura del 6.º Día de agricultura, pesca y silvicultura en Šibenik, donde el ministro Ivan Šipić y el secretario de Estado Mladen Barać hablaron de familias y vida rural. Menciona medidas generales del Ministerio, como ayudas por nacimiento, cofinanciación de vehículos para familias numerosas y el programa OTOK+ para 2027, pero no abre ninguna convocatoria para postularse.",
+    "el": {
+     "ar": [
+      "no",
+      "La nota no abre ninguna convocatoria a la que una persona que vive fuera de Croacia pueda postularse."
+     ],
+     "cit": [
+      "no",
+      "La nota no abre ninguna convocatoria a la que una persona ciudadana que vive fuera de Croacia pueda postularse."
+     ],
+     "res": [
+      "no",
+      "La nota no menciona residencia de diáspora ni un trámite para quienes viven en Croacia."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-otvaranju-6-dana-poljoprivrede-ribarstva-i-sumarstva-barac-zivot-na-selu-mora-biti-stvar-izbora-i-prilike-a-ne-odricanja/7728"
+    ],
+    "ai_generated": true,
+    "flag": "Es una noticia, no una convocatoria: no se carga como oportunidad salvo que se decida otra cosa. Las cifras mencionadas (618 y 803 euros por recién nacido, 4,5 y 6 millones para vehículos, 1 millón para OTOK+) son medidas generales o planes, no montos para postulantes de la diáspora; amount quedó en null. La suba a 803 euros depende de que se dicten las normas necesarias, según la fuente. Categoría elegida por falta de una opción exacta: revisar si corresponde otra. La fecha de publicación del sistema (2026-12-03) coincide con la fecha de la fuente (03.12.2026)."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/otvoreni-sajmovi-croagro-i-sajam-hrane-i-zdravog-zivljenja-poljoprivreda-i-ruralni-razvoj-vazni-su-za-demografsku-buducnost-hrvatske/7727",
+   "link": "https://mdu.gov.hr/vijesti-4693/otvoreni-sajmovi-croagro-i-sajam-hrane-i-zdravog-zivljenja-poljoprivreda-i-ruralni-razvoj-vazni-su-za-demografsku-buducnost-hrvatske/7727",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-11T22:10:13.058Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una noticia sobre ferias y un panel, no una convocatoria con ayudas que una persona o asociación pueda solicitar.",
+   "ficha": {
+    "cat": "emp",
+    "t": "Ferias CROAGRO y Sajam hrane: noticia sin convocatoria",
+    "t_hr": "Otvoreni sajmovi CROAGRO i Sajam hrane i zdravog življenja – poljoprivreda i ruralni razvoj važni su za demografsku budućnost Hrvatske",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "",
+    "what": "La nota informa sobre la apertura de las ferias CROAGRO (agricultura y maquinaria) y Sajmovi hrane i zdravog življenja en el Zagrebački velesajam. Incluye un panel sobre el regreso de emigrantes croatas, con el caso de una pareja que volvió de Suecia a la isla de Rab para instalar un OPG. No anuncia ninguna beca, ayuda ni plazo de postulación.",
+    "el": {
+     "ar": [
+      "no",
+      "La nota no es una convocatoria, así que no hay nada a lo que pueda postularse una persona que vive fuera de Croacia sin ciudadanía."
+     ],
+     "cit": [
+      "no",
+      "La nota no es una convocatoria, así que no hay nada a lo que pueda postularse una persona que vive fuera de Croacia con ciudadanía."
+     ],
+     "res": [
+      "no",
+      "La nota no describe ningún trámite ni programa de residencia para personas que viven en Croacia."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/vijesti-4693/otvoreni-sajmovi-croagro-i-sajam-hrane-i-zdravog-zivljenja-poljoprivreda-i-ruralni-razvoj-vazni-su-za-demografsku-buducnost-hrvatske/7727"
+    ],
+    "ai_generated": true,
+    "flag": "La fuente es una noticia de prensa y no contiene una convocatoria, por lo que la ficha queda como no relevante. Las cifras de 22,2 y 18,17 millones de euros corresponden a inversiones en vDrevtićs, guarderías y áreas de juego ya asignadas en 2025 y 2026 a proyectos de gobiernos locales; no son ayudas para personas ni asociaciones de la diáspora y no se cargaron como monto. Se eligió la categoría emp de forma provisional porque el esquema no tiene una categoría para noticias; revisar si conviene dejar la nota fuera del radar."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/provjerite-svoje-podatke-prvenstveno-korisnici-doplatka-za-djecu/7726",
+   "link": "https://mdu.gov.hr/vijesti-4693/provjerite-svoje-podatke-prvenstveno-korisnici-doplatka-za-djecu/7726",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-11T22:10:25.009Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una noticia informativa sobre revisar datos en el Registro Central de Población, sin convocatoria, beca ni ayuda a la que una persona o asociación pueda postularse.",
+   "ficha": {
+    "cat": "res",
+    "t": "Revisá tus datos antes de 2027, sobre todo si cobrás el doplatak za djecu",
+    "t_hr": "Provjerite svoje podatke, prvenstveno korisnici doplatka za djecu",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "",
+    "what": "El Ministerio explica que, desde el 1 de enero de 2027, los datos del Registro Central de Población se usarán como base para el derecho al doplatak za djecu (suplemento por hijos). Recomienda revisar que los datos y los miembros del hogar estén correctos, por ejemplo en e-Građani o en la oficina de la Porezna uprava, y presentar una declaración voluntaria si hace falta corregirlos.",
+    "el": {
+     "ar": [
+      "no",
+      "La nota no describe un programa al que se pueda postular desde el exterior; solo pide revisar datos."
+     ],
+     "cit": [
+      "no",
+      "La nota no describe un programa al que se pueda postular; solo recomienda revisar datos personales y del hogar."
+     ],
+     "res": [
+      "no",
+      "No es una ayuda de residencia de diáspora; trata de la actualización de datos para un beneficio ya existente."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/vijesti-4693/provjerite-svoje-podatke-prvenstveno-korisnici-doplatka-za-djecu/7726"
+    ],
+    "ai_generated": true,
+    "flag": "La fuente no da una fecha de cierre concreta; solo dice que desde el 1 de enero de 2027 los datos se usarán para el doplatak za djecu. La dirección del enlace incluye «prije-1-sijecnja-2027», pero ese texto no aparece en el cuerpo de la nota, así que dejé el plazo en null. Se marcó relevante en false porque es una noticia sin convocatoria; revisar si el equipo quiere publicarla igual como trámite informativo. La categoría «res» se eligió por ser la más cercana a trámites; confirmar si corresponde otra. La fuente no tiene instrucciones para el sistema; no hubo contenido que requiriera ignorarse."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  }
+ ]
+}
