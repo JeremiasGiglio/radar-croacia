@@ -1,6 +1,6 @@
 {
  "version": "2026-10-20",
- "verified_at": "2026-11-25",
+ "verified_at": "2026-12-18",
  "note": "Beta. Fichas revisadas por Jeremías Giglio (Zustro Labs) con fuentes oficiales. Los montos y plazos pueden cambiar: la fuente oficial manda.",
  "profiles": {
   "ar": "Vive fuera de Croacia, sin ciudadanía",
@@ -374,9 +374,8 @@
      45.33
     ]
    ],
-   "next": "La 2026 todavía no salió (la 2025 se publicó el 9/10 y se pidió del 13 al 31/10)",
-   "amount": "Hasta €10.000 en total (máximo 2 medidas). Para quien empieza: 80 % de €500 a €4.000; informática: 50 % de €300 a €2.700; máquinas: 50 % de €1.000 a €10.000",
-   "what": "Tres medidas de la ciudad para pequeñas empresas privadas con sede en Rijeka y al menos una persona empleada (puede ser tu autoempleo): para quien empieza (negocio de 2 años o menos), para sistemas y aplicaciones informáticas y para máquinas (solo industria manufacturera). Podés pedir hasta 2 medidas. Cubre gastos ya hechos y pagados, y se pide online.",
+   "amount": "Hasta €10.000 en total. Para quien empieza: 80 % de €500 a €4.000. Máquinas: 50 % de €1.000 a €10.000; equipos de energía renovable o ahorro: 50 % de €700 a €2.700",
+   "what": "Dos medidas de la ciudad para pequeñas empresas privadas con sede en Rijeka y al menos una persona empleada (puede ser tu autoempleo): para quien empieza (negocio de 2 años o menos, primer negocio en Croacia) y para máquinas (solo industria manufacturera). Cubre gastos hechos y pagados desde el 1/11/2025 y se pidió online del 16 al 30/11/2026. La 2027 todavía no tiene fecha.",
    "el": {
     "ar": [
      "no",
@@ -393,12 +392,13 @@
    },
    "src": [
     "rijeka.hr",
-    "https://www.rijeka.hr/announcement/javni-poziv-za-podnosenje-prijava-za-dodjelu-nepovratnih-potpora-iz-opceg-programa-mjera/"
+    "https://www.rijeka.hr/announcement/javni-poziv-za-podnosenje-prijava-za-dodjelu-nepovratnih-potpora-iz-opceg-programa-mjera-poticanja-razvoja-poduzetnistva-na-podrucju-grada-rijeke/"
    ],
-   "verified_at": "2026-10-20",
+   "verified_at": "2026-12-18",
    "fuente": "oficial",
    "abierta": false,
-   "t_hr": "Javni poziv za dodjelu nepovratnih potpora iz Općeg programa mjera poticanja razvoja poduzetništva"
+   "t_hr": "Javni poziv za dodjelu nepovratnih potpora iz Općeg programa mjera poticanja razvoja poduzetništva",
+   "deadline": "2026-11-30T16:00:00+01:00"
   },
   {
    "id": "municip",
@@ -777,7 +777,7 @@
      45.81
     ]
    ],
-   "next": "La 2026/27 todavía no salió (la anterior abrió el 17/12/2025 y cerró el 16/1/2026)",
+   "next": "La 2026/27 todavía no salió al 18/12/2026 (la anterior abrió el 17/12/2025 y cerró el 16/1/2026)",
    "amount": "€175 por mes durante 10 meses",
    "what": "Beca anual para alumnos regulares de grado o maestría que ya estudian en una universidad croata y tienen domicilio fuera de Croacia. En la última edición hubo 40 becas para la diáspora emigrada, por promedio y situación económica. No cubre doctorado.",
    "el": {
@@ -800,7 +800,44 @@
    ],
    "fuente": "oficial",
    "abierta": false,
-   "verified_at": "2026-10-20"
+   "verified_at": "2026-12-18"
+  },
+  {
+   "id": "college_europe",
+   "cat": "beca",
+   "t": "Beca del Ministerio para el posgrado del College of Europe",
+   "who": "Ministerio de Asuntos Exteriores y Europeos (Ministarstvo vanjskih i europskih poslova, MVEP)",
+   "pts": [
+    [
+     15.98,
+     45.81
+    ]
+   ],
+   "deadline": "2027-01-13T23:59:00+01:00",
+   "amount": "Matrícula completa, alojamiento y comidas. Los viajes de estudio se cubren completos en Natolin y Tirana, y en parte en Brujas",
+   "what": "Becas para estudiar el posgrado 2027/28 del College of Europe en Brujas, Natolin (Varsovia) o Tirana. Primero te tiene que aceptar el College: te inscribís en su sitio hasta el 13/1/2027 y la carta de referencia vence el 20/1/2027. Después el Ministerio elige a los becarios. Pide título universitario e inglés o francés.",
+   "el": {
+    "ar": [
+     "no",
+     "Es solo para ciudadanos croatas."
+    ],
+    "cit": [
+     "ok",
+     "Con pasaporte croata y título universitario. La página oficial no pide vivir fuera de Croacia."
+    ],
+    "res": [
+     "no",
+     "Pide ciudadanía croata: la residencia sola no alcanza."
+    ]
+   },
+   "src": [
+    "mvep.gov.hr",
+    "https://mvep.gov.hr/services-for-citizens/treaties-forms-and-documents/scholarships-for-college-of-europe/271169"
+   ],
+   "flag": "El Ministerio no dice la hora de cierre del 13/1: confirmala en el portal de inscripción del College.",
+   "verified_at": "2026-12-18",
+   "fuente": "oficial",
+   "abierta": false
   },
   {
    "id": "beca_gob_croata",
