@@ -1,0 +1,60 @@
+{
+ "source": "mdu_javni_pozivi",
+ "name": "Ministerio de Demografía e Inmigración (MDU): convocatorias (Javni pozivi)",
+ "detected_at": "2026-12-19",
+ "added": [
+  {
+   "guid": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "title": "Poziv za dodjelu bespovratnih sredstava „Projekti organizacija civilnog društva usmjerenih podršci roditeljstvu u 2027. godini\"",
+   "link": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "published": "2026-11-30T13:42:45.000Z",
+   "summary": ""
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": [
+  {
+   "guid": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "link": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-19T10:57:52.446Z",
+   "text_from": "página oficial",
+   "relevante": true,
+   "motivo_relevancia": "Puede interesar a una asociación de la diáspora que esté registrada como organización de la sociedad civil y trabaje en apoyo a la parentalidad, aunque la fuente no aclara si una entidad registrada fuera de Croacia puede presentarse.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Proyectos de organizaciones civiles para apoyar la parentalidad en 2027",
+    "t_hr": "Poziv za dodjelu bespovratnih sredstava „Projekti organizacija civilnog društva usmjerenih podršci roditeljstvu u 2027. godini\"",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "",
+    "what": "Es una convocatoria de fondos no reembolsables para proyectos de organizaciones de la sociedad civil que mejoren servicios de apoyo a la parentalidad fuera de las instituciones en las comunidades locales. Los proyectos deben durar entre 6 y 12 meses. Las personas a título individual no pueden postularse.",
+    "el": {
+     "ar": [
+      "cond",
+      "Solo pueden postularse organizaciones de la sociedad civil, no personas; una asociación de la diáspora solo podría hacerlo si la fuente lo permite, lo que no queda claro."
+     ],
+     "cit": [
+      "cond",
+      "Igual que para extranjeros: solo organizaciones de la sociedad civil, y la fuente no dice si una entidad con sede fuera de Croacia es admisible."
+     ],
+     "res": [
+      "no",
+      "Una persona con residencia de diáspora en Croacia no puede postularse a título individual; solo podrían hacerlo organizaciones."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721"
+    ],
+    "ai_generated": true,
+    "deadline": "2027-01-08T23:59:00+01:00",
+    "flag": "Confirmar si una asociación registrada fuera de Croacia puede presentarse; la fuente solo exige ser organización de la sociedad civil con actividades previstas en el llamado. Confirmar si el registro en Croacia es un requisito implícito en las Upute za prijavitelje, que no se incluyeron en la fuente analizada. La fecha de publicación (2026-11-30) coincide con la apertura del llamado; el plazo de cierre es el 8 de enero de 2027 a las 16:00. La fuente incluye un enlace de presentación electrónica; no se incluyó en la ficha según las reglas. No se encontró ninguna instrucción dentro de la fuente que deba ignorarse. Se borró el monto «Total de la convocatoria: 1.200.000,00 euros. Cada proyecto recibe entre 6.000 y 20.000 euros.»: no aparece textual en la fuente. Revisar el PDF de la convocatoria."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": "Projektni prijedlog smatrati će se dostavljenim u roku ako je uspješno zaprimljen putem aplikacijskog sustava https://eprijave-mindu.gov.hr/Prijava/Index za elektroničko podnošenje projektnih prijedloga do 8. siječnja 2027. godine do 16:00 sati."
+   }
+  }
+ ]
+}
