@@ -1,0 +1,492 @@
+{
+ "source": "matis_novosti",
+ "name": "Hrvatska matica iseljenika: novedades y programas (Novosti)",
+ "detected_at": "2026-12-19",
+ "added": [
+  {
+   "guid": "https://matis.hr/?p=82442",
+   "title": "Božićni poklon gradu na Neretvi",
+   "link": "https://matis.hr/novosti/bozicni-poklon-gradu-na-neretvi/",
+   "published": "2026-12-16T13:59:36.000Z",
+   "summary": "U Mostaru je održan folklorno-vokalni koncert „Gradu s ljubavlju“ u organizaciji HKUD Sv. Ante – Cim"
+  },
+  {
+   "guid": "https://matis.hr/?p=82386",
+   "title": "Potpisan Sporazum između Središnjeg državnog ureda za Hrvate izvan Republike Hrvatske i Hine",
+   "link": "https://matis.hr/novosti/potpisan-sporazum-izmedu-sredisnjeg-drzavnog-ureda-za-hrvate-izvan-republike-hrvatske-i-hine/",
+   "published": "2026-12-15T10:24:40.000Z",
+   "summary": "Hina i Središnji državni ured za Hrvate izvan Hrvatske potpisali su 14. prosinca u Zagrebu Sporazum kojim će se za 20 medijskih organizacija hrvatskih zajednica osigurati pristup Hininim vijestima i fotografijama"
+  },
+  {
+   "guid": "https://matis.hr/?p=82394",
+   "title": "Putujuća škola među Hrvatima u Slovačkoj",
+   "link": "https://matis.hr/novosti/putujuca-skola-medu-hrvatima-u-slovackoj/",
+   "published": "2026-12-14T22:28:00.000Z",
+   "summary": "Četrdesetak djece iz Devinskoga Novog Sela, Hrvatskoga Groba i Čunova na jezičnim, dramskim i likovnim radionicama otkrivalo je bogatstvo hrvatskoga jezika i kulturne baštine"
+  },
+  {
+   "guid": "https://matis.hr/?p=82380",
+   "title": "Jačanje Matičine globalne folklorne mreže",
+   "link": "https://matis.hr/novosti/jacanje-maticine-globalne-folklorne-mreze/",
+   "published": "2026-12-14T15:03:24.000Z",
+   "summary": "Potpisan je Sporazum o programskoj suradnji između HMI-ja i Hrvatsko-kanadskoga folklornog saveza Istočne Kanade"
+  },
+  {
+   "guid": "https://matis.hr/?p=82377",
+   "title": "Dražen Kutleša imenovan kardinalom – velika radost za Hrvate diljem svijeta",
+   "link": "https://matis.hr/novosti/drazen-kutlesa-imenovan-kardinalom-velika-radost-za-hrvate-diljem-svijeta/",
+   "published": "2026-12-14T11:04:18.000Z",
+   "summary": "Hrvatska matica iseljenika upućuje iskrene čestitke zagrebačkom nadbiskupu na imenovanju kardinalom"
+  },
+  {
+   "guid": "https://matis.hr/?p=82298",
+   "title": "U Hrvatskoj matici iseljenika predstavljena znanstvena monografija o ranim vezama dr. Franje Tuđmana s hrvatskim iseljeništvom",
+   "link": "https://matis.hr/novosti/u-hrvatskoj-matici-iseljenika-predstavljena-znanstvena-monografija-o-ranim-vezama-dr-franje-tudmana-s-hrvatskim-iseljenistvom/",
+   "published": "2026-12-11T10:30:19.000Z",
+   "summary": "U Hrvatskoj matici iseljenika predstavljena je monografija dr. sc. Ivana Tepeša"
+  },
+  {
+   "guid": "https://matis.hr/?p=82337",
+   "title": "Javni natječaj za prijam na neodređeno vrijeme u Hrvatskoj matici iseljenika",
+   "link": "https://matis.hr/natjecaji/javni-natjecaj-za-prijam-na-odredeno-vrijeme-u-hrvatskoj-matici-iseljenika-2/",
+   "published": "2026-12-11T07:29:30.000Z",
+   "summary": "Tekst natječaja: Objavljeno: 11.12.2026."
+  },
+  {
+   "guid": "https://matis.hr/?p=82373",
+   "title": "Obrazac prijave na natječaj",
+   "link": "https://matis.hr/natjecaji/obrazac-prijave-na-natjecaj/",
+   "published": "2026-12-10T13:18:11.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://matis.hr/?p=67346",
+   "title": "Hrvatski internetski tečaj HIT-1",
+   "link": "https://matis.hr/programi/hrvatski-internetski-tecaj-hit-1-3/",
+   "published": "2026-12-09T08:43:18.000Z",
+   "summary": "e-tečaj hrvatskoga jezika za početnu razinu učenja Proljetni semestar 1. ožujka – 23. svibnja 2027. (prijave do 19. veljače 2027.) Jesenski semestar 13. rujna – 5. prosinca 2027. (prijave do 3. rujna 2027.) Organizatori Sveučilište u Zagrebu, Hrvatska matica iseljenika i Sveučilišni računski centar SRCE organiziraju e-tečaj hrvatskoga jezika za početnu razinu učenja. Tečaj je namijenjen osobama koji hrvatski jezik ne […]"
+  },
+  {
+   "guid": "https://matis.hr/?p=82272",
+   "title": "Očuvanje hrvatske kulturne baštine i hrvatskog nacionalnog identiteta u Kotoru, Tivtu i Baru",
+   "link": "https://matis.hr/novosti/ocuvanje-hrvatske-kulturne-bastine-i-hrvatskog-nacionalnog-identiteta-u-kotoru-tivtu-i-baru/",
+   "published": "2026-12-08T12:58:33.000Z",
+   "summary": "Od 3. do 5. prosinca u Kotoru, Tivtu i Baru održana je kulturna manifestacija „Čuvari tradicijske baštine i hrvatskog nacionalnog identiteta u Crnoj Gori“"
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": [
+  {
+   "guid": "https://matis.hr/?p=82442",
+   "link": "https://matis.hr/novosti/bozicni-poklon-gradu-na-neretvi/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-19T10:55:25.598Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una nota periodística sobre un concierto ya realizado, no una convocatoria a la que una persona o asociación pueda postularse.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Concierto de Navidad a la ciudad de Mostar",
+    "t_hr": "Božićni poklon gradu na Neretvi",
+    "who": "Asociación cultural folklórica HKUD Sv. Ante – Cim Mostar (HKUD Sv. Ante – Cim Mostar)",
+    "amount": "",
+    "what": "La nota cuenta el concierto folklórico-vocal «Gradu s ljubavlju» que la asociación HKUD Sv. Ante – Cim Mostar realizó el 12 de diciembre de 2026 en Mostar, como regalo navideño a la ciudad. Participaron también otros grupos folklóricos de Croacia y se presentó una nueva coreografía. No se ofrece ningún programa, beca ni ayuda para postularse.",
+    "el": {
+     "ar": [
+      "no",
+      "La nota no describe ningún programa ni convocatoria a la que una persona fuera de Croacia pueda aplicar."
+     ],
+     "cit": [
+      "no",
+      "La nota no describe ningún programa ni convocatoria a la que una persona con ciudadanía croata pueda aplicar."
+     ],
+     "res": [
+      "no",
+      "La nota no describe ninguna convocatoria vinculada a la residencia de diáspora en Croacia."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/novosti/bozicni-poklon-gradu-na-neretvi/"
+    ],
+    "ai_generated": true,
+    "flag": "Es una noticia sobre un evento ya ocurrido en Mostar (Bosnia y Herzegovina), no una convocatoria; conviene confirmar que no haya una convocatoria asociada en la fuente oficial. La fuente no menciona ninguna fecha de cierre ni monto. El texto de la fuente no contiene instrucciones para el sistema; se lo tomó solo como dato."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=82386",
+   "link": "https://matis.hr/novosti/potpisan-sporazum-izmedu-sredisnjeg-drzavnog-ureda-za-hrvate-izvan-republike-hrvatske-i-hine/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-19T10:55:41.472Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una noticia sobre un acuerdo ya firmado y todavía no hay una convocatoria abierta a la que una persona o asociación pueda postularse.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Acuerdo para que medios de comunidades croatas accedan a noticias de Hina",
+    "t_hr": "Potpisan Sporazum između Središnjeg državnog ureda za Hrvate izvan Republike Hrvatske i Hine",
+    "who": "Oficina Central del Estado para los Croatas fuera de la República de Croacia (Središnji državni ured za Hrvate izvan Republike Hrvatske) y la agencia de noticias Hina",
+    "amount": "",
+    "what": "La oficina estatal y Hina firmaron un acuerdo para financiar una suscripción colectiva a los servicios informativos de Hina. Según la nota, la oficina publicará hasta fin de año un llamado público para elegir 20 medios de comunidades croatas fuera de Croacia que reciban esas noticias y fotos. Por ahora es solo un anuncio, sin requisitos ni plazos concretos.",
+    "el": {
+     "ar": [
+      "cond",
+      "Solo anuncia un futuro llamado para medios de comunidades croatas; habrá que revisar los requisitos cuando se publique."
+     ],
+     "cit": [
+      "cond",
+      "Solo anuncia un futuro llamado para medios de comunidades croatas; habrá que revisar los requisitos cuando se publique."
+     ],
+     "res": [
+      "no",
+      "El programa está dirigido a medios de comunidades croatas fuera de Croacia, no a residentes con residencia de diáspora."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/novosti/potpisan-sporazum-izmedu-sredisnjeg-drzavnog-ureda-za-hrvate-izvan-republike-hrvatske-i-hine/"
+    ],
+    "ai_generated": true,
+    "flag": "Confirmar cuando se publique el javni poziv (convocatoria) su fecha de cierre y requisitos; el texto solo dice que será publicada hasta fin de año. La nota no indica el monto del acuerdo ni la cifra de financiación. El año 2026 se toma de la fecha de publicación del aviso; el texto menciona el 14 de prosinca sin año. Reevaluar relevante a true si se publica la convocatoria para medios de la diáspora."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=82394",
+   "link": "https://matis.hr/novosti/putujuca-skola-medu-hrvatima-u-slovackoj/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-19T10:55:55.035Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una crónica de una actividad ya realizada para niños de comunidades croatas en Eslovaquia, sin convocatoria abierta para postularse.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Escuela itinerante entre croatas de Eslovaquia (crónica de actividad)",
+    "t_hr": "Putujuća škola među Hrvatima u Slovačkoj",
+    "who": "Hrvatska matica iseljenika (Hrvatska matica iseljenika), junto con el Središnji državni ured za Hrvate izvan RH (Središnji državni ured za Hrvate izvan Republike Hrvatske)",
+    "amount": "",
+    "what": "Nota que cuenta la realización del programa Putujuća škola en Eslovaquia, con unos cuarenta chicos de entre 6 y 14 años de Devinsko Novo Selo, Hrvatski Grob y Čunovo que participaron en talleres de idioma, drama y arte. También se entregaron juegos educativos y libros a asociaciones croatas locales. No describe una convocatoria nueva.",
+    "el": {
+     "ar": [
+      "no",
+      "No hay convocatoria abierta; la nota describe un programa ya realizado."
+     ],
+     "cit": [
+      "no",
+      "No hay convocatoria abierta; la nota describe un programa ya realizado."
+     ],
+     "res": [
+      "no",
+      "La fuente no trata sobre residencia ni trámites."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/novosti/putujuca-skola-medu-hrvatima-u-slovackoj/"
+    ],
+    "ai_generated": true,
+    "flag": "Es una nota periodística de un evento ya realizado; no hay convocatoria, monto ni plazo para confirmar. La fuente no indica si el programa tendrá una nueva edición abierta a personas o asociaciones de la diáspora; conviene revisar la web de la Hrvatska matica iseljenika antes de publicar algo distinto. Los enlaces de la sección 'Vezani sadržaj' no tienen relación con el tema y no se incluyeron."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=82380",
+   "link": "https://matis.hr/novosti/jacanje-maticine-globalne-folklorne-mreze/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-19T10:56:09.116Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una noticia sobre un acuerdo de cooperación ya firmado y no describe una convocatoria a la que una persona o asociación pueda postularse.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Acuerdo de cooperación entre la Matica y una federación folklórica canadiense",
+    "t_hr": "Jačanje Matičine globalne folklorne mreže",
+    "who": "Hrvatska matica iseljenika (Hrvatska matica iseljenika)",
+    "amount": "",
+    "what": "La Matica Croata de los Emigrados firmó un acuerdo de programa con el Consejo Directivo de la Federación Folklórica Croata-Canadiense del Este de Canadá para fortalecer la cooperación en la preservación y difusión del folklore croata en la diáspora. La nota menciona que, entre sus programas, existen la Escuela de Verano y la Escuela de Invierno de Folklore Croata, pero no da fechas ni condiciones para participar.",
+    "el": {
+     "ar": [
+      "no",
+      "La nota informa un acuerdo firmado entre instituciones y no ofrece nada para que una persona se postule desde el exterior."
+     ],
+     "cit": [
+      "no",
+      "La nota informa un acuerdo firmado entre instituciones y no ofrece nada para que una persona se postule desde el exterior."
+     ],
+     "res": [
+      "no",
+      "No corresponde: la nota no describe un programa de residencia ni trámites para vivir en Croacia."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/novosti/jacanje-maticine-globalne-folklorne-mreze/"
+    ],
+    "ai_generated": true,
+    "flag": "Es una noticia sin convocatoria, con fecha de publicación 2026-12-14; por eso relevante quedó en false. La fuente menciona la Ljetna i Zimska škola hrvatskoga folklora como programas existentes, pero no da fechas, costos ni requisitos. Si se quiere difundir, habría que buscar la convocatoria oficial de esas escuelas en otra fuente. La fuente no contiene ningún monto ni plazo de cierre."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=82377",
+   "link": "https://matis.hr/novosti/drazen-kutlesa-imenovan-kardinalom-velika-radost-za-hrvate-diljem-svijeta/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-19T10:56:22.272Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una noticia de felicitación por el nombramiento del arzobispo de Zagreb como cardenal, sin ninguna convocatoria, beca, ayuda ni programa al que una persona o asociación pueda postularse.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Felicitación por el nombramiento de Dražen Kutleša como cardenal",
+    "t_hr": "Dražen Kutleša imenovan kardinalom – velika radost za Hrvate diljem svijeta",
+    "who": "Hrvatska matica iseljenika (Hrvatska matica iseljenika)",
+    "amount": "",
+    "what": "Es un comunicado en el que la Hrvatska matica iseljenika felicita al arzobispo de Zagreb, Dražen Kutleša, por su nombramiento como cardenal. Destaca el papel de la Iglesia en la preservación de la fe, la identidad croata y el vínculo de la diáspora con la patria. No describe ningún programa ni convocatoria.",
+    "el": {
+     "ar": [
+      "no",
+      "No hay convocatoria ni programa al que postularse."
+     ],
+     "cit": [
+      "no",
+      "No hay convocatoria ni programa al que postularse."
+     ],
+     "res": [
+      "no",
+      "No hay convocatoria ni programa vinculado a la residencia de diáspora."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/novosti/drazen-kutlesa-imenovan-kardinalom-velika-radost-za-hrvate-diljem-svijeta/"
+    ],
+    "ai_generated": true,
+    "flag": "Es una noticia y no una convocatoria; se descarta por relevante=false. La categoría 'proy' se asignó solo porque el esquema exige una, así que conviene revisar si el aviso debería quedar fuera del Radar. La mención a la visita del papa León XIV a Croacia es contexto y no describe un programa para la diáspora. Los enlaces de 'Vezani sadržaj' son notas antiguas no relacionadas y no se usaron."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=82298",
+   "link": "https://matis.hr/novosti/u-hrvatskoj-matici-iseljenika-predstavljena-znanstvena-monografija-o-ranim-vezama-dr-franje-tudmana-s-hrvatskim-iseljenistvom/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-19T10:56:33.470Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una noticia sobre la presentación de un libro de historia y no describe ninguna beca, curso, ayuda ni convocatoria que una persona o asociación pueda aprovechar.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Presentan en Zagreb un libro sobre las primeras relaciones de Franjo Tuđman con la emigración croata",
+    "t_hr": "U Hrvatskoj matici iseljenika predstavljena znanstvena monografija o ranim vezama dr. Franje Tuđmana s hrvatskim iseljeništvom",
+    "who": "Hrvatska matica iseljenika (Hrvatska matica iseljenika)",
+    "amount": "",
+    "what": "La Hrvatska matica iseljenika presentó la monografía «Sjeme neovisnosti», del historiador Ivan Tepeš, sobre los vínculos de Franjo Tuđman con la emigración croata entre 1964 y 1972. No se anuncia ninguna convocatoria, plazo ni monto para participar.",
+    "el": {
+     "ar": [
+      "no",
+      "No hay convocatoria abierta; la fuente solo informa sobre la presentación de un libro."
+     ],
+     "cit": [
+      "no",
+      "No hay convocatoria abierta; la fuente solo informa sobre la presentación de un libro."
+     ],
+     "res": [
+      "no",
+      "No hay convocatoria ni trámite relacionado con residencia en la fuente."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/novosti/u-hrvatskoj-matici-iseljenika-predstavljena-znanstvena-monografija-o-ranim-vezama-dr-franje-tudmana-s-hrvatskim-iseljenistvom/"
+    ],
+    "ai_generated": true,
+    "flag": "La fuente es una noticia sin convocatoria; probablemente no corresponda publicarla como oportunidad en el Radar. La categoría 'proy' se asignó solo por cumplir el formato; confirmar si conviene excluir el aviso. El texto no contiene instrucciones para el sistema; se tomó solo como dato."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=82337",
+   "link": "https://matis.hr/natjecaji/javni-natjecaj-za-prijam-na-odredeno-vrijeme-u-hrvatskoj-matici-iseljenika-2/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-19T10:56:47.844Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una convocatoria de empleo público para un puesto de asesor en la Hrvatska matica iseljenika, no una beca, ayuda o programa para personas o asociaciones de la diáspora.",
+   "ficha": {
+    "cat": "emp",
+    "t": "Concurso de trabajo: asesor en la Dirección de la Matica iseljenika",
+    "t_hr": "Javni natječaj za prijam na neodređeno vrijeme u Hrvatskoj matici iseljenika",
+    "who": "Hrvatska matica iseljenika (Hrvatska matica iseljenika)",
+    "amount": "",
+    "what": "Es un llamado público para cubrir un puesto de asesor en la oficina de la dirección de la Hrvatska matica iseljenika, el organismo estatal que trabaja con los croatas en el exterior. La fuente publica el formulario de postulación, pero no detalla requisitos, funciones ni condiciones del cargo.",
+    "el": {
+     "ar": [
+      "cond",
+      "La fuente no indica requisitos de residencia ni de nacionalidad para el puesto, así que no se puede confirmar si una persona que vive fuera de Croacia puede postularse."
+     ],
+     "cit": [
+      "cond",
+      "La fuente no indica requisitos de residencia ni de nacionalidad para el puesto, así que no se puede confirmar si una persona ciudadana que vive fuera de Croacia puede postularse."
+     ],
+     "res": [
+      "cond",
+      "La fuente no indica requisitos para el puesto, así que no se puede confirmar si la persona con residencia de diáspora en Croacia reúne las condiciones."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/natjecaji/javni-natjecaj-za-prijam-na-odredeno-vrijeme-u-hrvatskoj-matici-iseljenika-2/"
+    ],
+    "ai_generated": true,
+    "flag": "El título del aviso dice «na neodređeno vrijeme» (tiempo indeterminado), pero el texto relacionado dice «na određeno vrijeme» (tiempo determinado). Hay que confirmar el tipo de contrato. El texto de la fuente es breve y no trae requisitos, funciones, fecha de cierre ni condiciones salariales. Hay que revisar el formulario de postulación oficial antes de publicar cualquier dato. El encabezado del texto dice «savjetnik u Uredu ravnatelja» (asesor en la oficina de la dirección), que no coincide del todo con el título del aviso. Conviene confirmar el nombre exacto del puesto. Como es un concurso de empleo público, relevante quedó en false según la regla 5. Si el equipo decide que puede interesar a personas de la diáspora, habría que revisar esa clasificación."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=82373",
+   "link": "https://matis.hr/natjecaji/obrazac-prijave-na-natjecaj/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-19T10:57:01.251Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es un formulario de postulación a concursos de empleo en la propia Hrvatska matica iseljenika, y no un programa para descendientes ni para asociaciones de la diáspora.",
+   "ficha": {
+    "cat": "emp",
+    "t": "Formulario de postulación a concurso de empleo",
+    "t_hr": "Obrazac prijave na natječaj",
+    "who": "Hrvatska matica iseljenika (Hrvatska matica iseljenika)",
+    "amount": "",
+    "what": "La fuente solo contiene el título de un formulario de postulación y enlaces a dos llamados públicos para cubrir puestos de trabajo en la Hrvatska matica iseljenika, uno por tiempo indeterminado y otro por tiempo determinado. No describe requisitos ni condiciones de los puestos.",
+    "el": {
+     "ar": [
+      "cond",
+      "La fuente no dice si los puestos exigen vivir en Croacia o tener residencia allí, así que no se puede confirmar para quien vive fuera del país."
+     ],
+     "cit": [
+      "cond",
+      "La fuente no dice si los puestos exigen vivir en Croacia o tener residencia allí, así que no se puede confirmar para quien vive fuera del país con ciudadanía."
+     ],
+     "res": [
+      "cond",
+      "Son puestos de trabajo en una institución pública; hay que revisar los requisitos del llamado para saber si aplica a quien tiene residencia de diáspora."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/natjecaji/obrazac-prijave-na-natjecaj/"
+    ],
+    "ai_generated": true,
+    "flag": "La fuente es solo el título de un formulario y los enlaces a dos llamados (indefinido y determinado); falta el texto de las convocatorias con requisitos, plazos y condiciones. Revisar si los llamados ya están cerrados, ya que la fuente no da fecha de cierre. Por ser empleo en la administración pública, se marcó como no relevante según la regla 5; confirmar esta decisión. El texto de la fuente no contiene instrucciones para el agente; no se detectó contenido que intente alterar las reglas."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=67346",
+   "link": "https://matis.hr/programi/hrvatski-internetski-tecaj-hit-1-3/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-19T10:57:20.537Z",
+   "text_from": "página oficial",
+   "relevante": true,
+   "motivo_relevancia": "Es un curso de croata en línea de nivel inicial que la fuente no restringe por lugar de residencia ni por ciudadanía, así que una persona descendiente de croatas podría anotarse.",
+   "ficha": {
+    "cat": "beca",
+    "t": "Curso en línea de croata nivel inicial (HIT-1)",
+    "t_hr": "e-tečaj hrvatskoga jezika za početnu razinu učenja",
+    "who": "Sveučilište u Zagrebu (Sveučilište u Zagrebu), junto con Hrvatska matica iseljenika y el Sveučilišni računski centar SRCE (Sveučilišni računski centar SRCE)",
+    "amount": "550 euros por el curso (cuota de inscripción por persona, no el total de la convocatoria)",
+    "what": "Curso de croata para principiantes, a distancia, con una plataforma Moodle, 7 unidades de estudio y 8.ª unidad de repaso, además de 24 horas de clase en vivo con un lector por videoconferencia dos veces por semana. Está pensado para quienes no saben croata o solo conocen lo básico, y al final hay un examen escrito y oral. Si se aprueba el examen se entrega un certificado de la Universidad de Zagreb y, si no, solo una constancia de participación.",
+    "el": {
+     "ar": [
+      "ok",
+      "La fuente dice que el curso es para personas que no saben croata o solo conocen lo básico y no exige residir en Croacia."
+     ],
+     "cit": [
+      "ok",
+      "La fuente dice que el curso es para personas que no saben croata o solo conocen lo básico y no exige residir en Croacia."
+     ],
+     "res": [
+      "cond",
+      "El curso no excluye a quienes viven en Croacia, pero la fuente no menciona ese perfil; confirmar."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/programi/hrvatski-internetski-tecaj-hit-1-3/"
+    ],
+    "ai_generated": true,
+    "deadline": "2027-02-19T23:59:00+01:00",
+    "flag": "Hay dos semestres: el de primavera 2027 (inicio 1 de marzo, inscripción hasta el 19 de febrero de 2027) y el de otoño 2027 (inicio 13 de septiembre, inscripción hasta el 3 de septiembre de 2027). Se cargó el primero como plazo principal; confirmar cuál mostrar. El aviso dice MOGUĆNOST STIPENDIJE (posibilidad de beca) pero no da detalles del monto ni de los requisitos; confirmar con la universidad. El título oficial en la fuente es e-tečaj hrvatskoga jezika za početnu razinu učenja; el título HIT-1 viene del aviso. El pago no se devuelve si la persona abandona el curso en cualquier momento. Hay que tener habilidades informáticas básicas, computadora con parlantes, micrófono y cámara web, y el acceso a la plataforma dura solo lo que dure el curso. La inscripción formal requiere enviar el formulario por correo a ecroatian@unizg.hr; la fuente no indica un link de inscripción. Confirmar si el curso acepta personas que viven en Croacia y si el precio de 550 euros es el mismo para todos los perfiles."
+   },
+   "citas": {
+    "amount": "Cijena e-tečaja: 550 eura",
+    "deadline": "1. ožujka – 23. svibnja 2027. (prijave do 19. veljače 2027.)"
+   }
+  },
+  {
+   "guid": "https://matis.hr/?p=82272",
+   "link": "https://matis.hr/novosti/ocuvanje-hrvatske-kulturne-bastine-i-hrvatskog-nacionalnog-identiteta-u-kotoru-tivtu-i-baru/",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-19T10:57:35.470Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es una noticia sobre un evento cultural ya realizado (3 al 5 de diciembre), no una convocatoria a la que una persona o asociación pueda postularse.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Encuentro cultural de la comunidad croata en Kotor, Tivat y Bar",
+    "t_hr": "Očuvanje hrvatske kulturne baštine i hrvatskog nacionalnog identiteta u Kotoru, Tivtu i Baru",
+    "who": "Matica Croata de Emigrados, filial Dubrovnik (Hrvatska matica iseljenika – Podružnica Dubrovnik), en suorganización con el Consejo Nacional Croata de Montenegro (Hrvatsko nacionalno vijeće Crne Gore)",
+    "amount": "",
+    "what": "Fue una manifestación cultural de tres días con conciertos del grupo de canto a cappella dubrovačka klapa Ragusa y proyecciones de documentales en Kotor, Tivat y Bar. Estuvo dedicada a tres figuras de la comunidad croata de Montenegro y buscó destacar la preservación de la cultura y la identidad croata en esa región. No hay ninguna convocatoria abierta asociada.",
+    "el": {
+     "ar": [
+      "no",
+      "No hay convocatoria ni programa al que postularse; la nota describe un evento ya realizado."
+     ],
+     "cit": [
+      "no",
+      "No hay convocatoria ni programa al que postularse; la nota describe un evento ya realizado."
+     ],
+     "res": [
+      "no",
+      "No aplica a residencia ni trámites; es una noticia sobre un evento cultural pasado."
+     ]
+    },
+    "src": [
+     "matis.hr",
+     "https://matis.hr/novosti/ocuvanje-hrvatske-kulturne-bastine-i-hrvatskog-nacionalnog-identiteta-u-kotoru-tivtu-i-baru/"
+    ],
+    "ai_generated": true,
+    "flag": "La nota dice que la manifestación ya se realizó («održana»), por lo que no corresponde publicarla como oportunidad vigente. El título del aviso (Očuvanje hrvatske kulturne baštine...) no coincide con el encabezado del cuerpo (Čuvari tradicijske baštine i hrvatskog nacionalnog identiteta u Crnoj Gori); conviene confirmar cuál es el título oficial. Las fechas del texto (3 a 5 de diciembre) no traen año; se asume 2026 por la fecha de publicación, a confirmar. El texto no menciona ninguna convocatoria, monto ni plazo. Sin embargo, si la Matica publica una convocatoria posterior para estos proyectos, habría que revisarla por separado. La fuente no contiene instrucciones dirigidas al agente; se analizó solo como dato."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  }
+ ]
+}
