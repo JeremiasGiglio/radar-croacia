@@ -1,0 +1,45 @@
+{
+ "source": "oficina_vijesti",
+ "name": "Oficina para los Croatas fuera de Croacia: novedades (Vijesti)",
+ "detected_at": "2026-12-26",
+ "added": [
+  {
+   "guid": "https://hrvatiizvanrh.gov.hr/vijesti/odluka-o-dodjeli-financijske-potpore-za-posebne-potrebe-i-projekte-od-interesa-za-hrvate-izvan-republike-hrvatske-za-2026-godinu/6593",
+   "title": "Odluka o dodjeli financijske potpore za posebne potrebe i projekte od interesa za Hrvate izvan Republike Hrvatske za 2026. godinu",
+   "link": "https://hrvatiizvanrh.gov.hr/vijesti/odluka-o-dodjeli-financijske-potpore-za-posebne-potrebe-i-projekte-od-interesa-za-hrvate-izvan-republike-hrvatske-za-2026-godinu/6593",
+   "published": "2026-12-22T12:53:42.000Z",
+   "summary": "Središnji državni ured za Hrvate izvan Republike Hrvatske donio je Odluku o dodjeli financijske potpore za posebne potrebe i projekte od interesa za Hrvate izvan Republike Hrvatske za 2026. godinu."
+  },
+  {
+   "guid": "https://hrvatiizvanrh.gov.hr/vijesti/javni-natjecaj-za-dodjelu-stipendija-studentima-pripadnicima-hrvatskog-naroda-izvan-republike-hrvatske-za-akademsku-godinu-2026-2027-6592/6592",
+   "title": "Javni natječaj za dodjelu stipendija studentima – pripadnicima hrvatskog naroda izvan Republike Hrvatske – za akademsku godinu 2026./2027.",
+   "link": "https://hrvatiizvanrh.gov.hr/vijesti/javni-natjecaj-za-dodjelu-stipendija-studentima-pripadnicima-hrvatskog-naroda-izvan-republike-hrvatske-za-akademsku-godinu-2026-2027-6592/6592",
+   "published": "2026-12-21T10:46:24.000Z",
+   "summary": "Središnji državni ured za Hrvate izvan Republike Hrvatske objavljuje Javni natječaj za dodjelu stipendija studentima - pripadnicima hrvatskog naroda izvan Republike Hrvatske - za akademsku godinu 2026./2027."
+  },
+  {
+   "guid": "https://hrvatiizvanrh.gov.hr/vijesti/potpisan-sporazum-izmedju-sredisnjeg-drzavnog-ureda-za-hrvate-izvan-republike-hrvatske-i-hina-e/6589",
+   "title": "Potpisan Sporazum između Središnjeg državnog ureda za Hrvate izvan Republike Hrvatske i Hina-e",
+   "link": "https://hrvatiizvanrh.gov.hr/vijesti/potpisan-sporazum-izmedju-sredisnjeg-drzavnog-ureda-za-hrvate-izvan-republike-hrvatske-i-hina-e/6589",
+   "published": "2026-12-14T13:53:36.000Z",
+   "summary": "Novi model potpore hrvatskim medijima izvan domovine i jačanje povezanosti hrvatskog informacijskog prostora"
+  },
+  {
+   "guid": "https://hrvatiizvanrh.gov.hr/vijesti/obavijest-o-internim-oglasima-6588/6588",
+   "title": "Obavijest o internim oglasima",
+   "link": "https://hrvatiizvanrh.gov.hr/vijesti/obavijest-o-internim-oglasima-6588/6588",
+   "published": "2026-12-04T14:03:24.000Z",
+   "summary": "Na temelju članka 7. stavka 2. Uredbe o postupku zapošljavanja u državnoj službi (Narodne novine, broj 124/2024 i 99/2026) Središnji državni ured za Hrvate izvan Republike Hrvatske objavljuje Obavijesti o internim oglasima."
+  },
+  {
+   "guid": "https://hrvatiizvanrh.gov.hr/vijesti/vlada-republike-hrvatske-nastavlja-jacati-odnose-i-suradnju-te-pruzati-snaznu-potporu-hrvatima-izvan-republike-hrvatske-6586/6586",
+   "title": "Vlada Republike Hrvatske nastavlja jačati odnose i suradnju te pružati snažnu potporu Hrvatima izvan Republike Hrvatske",
+   "link": "https://hrvatiizvanrh.gov.hr/vijesti/vlada-republike-hrvatske-nastavlja-jacati-odnose-i-suradnju-te-pruzati-snaznu-potporu-hrvatima-izvan-republike-hrvatske-6586/6586",
+   "published": "2026-12-04T13:13:16.000Z",
+   "summary": "Na 231. sjednici Vlada Republike Hrvatske donijela odluke koje unapređuju položaj i kvalitetu života, doprinose očuvanju i njegovanju nacionalnog identiteta, hrvatskog jezika, kulturnog stvaralaštva i baštine te utječu na jačanje povezanosti Hrvata izvan Republike Hrvatske s Hrvatskom."
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": []
+}

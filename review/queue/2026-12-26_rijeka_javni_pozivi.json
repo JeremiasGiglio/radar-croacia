@@ -1,0 +1,26 @@
+{
+ "source": "rijeka_javni_pozivi",
+ "name": "Ciudad de Rijeka (Grad Rijeka): convocatorias públicas (Javni pozivi)",
+ "detected_at": "2026-12-26",
+ "added": [
+  {
+   "guid": "wp:324441",
+   "title": "Javni poziv za podnošenje prijedloga za dodjelu nagrada Primorsko-goranske županije u 2026. godini",
+   "link": "https://www.rijeka.hr/javni-poziv-za-podnosenje-prijedloga-za-dodjelu-nagrada-primorsko-goranske-zupanije-u-2026-godini/",
+   "published": "2026-12-21T10:50:28.000Z",
+   "updated": "2026-12-21T10:52:05.000Z",
+   "summary": "Odbor za izbor, imenovanja i dodjelu povelja i priznanja Županijske skupštine Primorsko-goranske županije objavio je Javni poziv za podnošenje prijedloga za dodjelu nagrada Primorsko-goranske županije u 2026. godini."
+  },
+  {
+   "guid": "wp:324042",
+   "title": "S kolegija gradonačelnice – potpore djeci i poduzetnicima te odluke vezane uz Rijeka Advent",
+   "link": "https://www.rijeka.hr/kolegij-gradonacelnice-potpore-najmladima-i-poduzetnicima-te-organizacija-adventskih-lokacija/",
+   "published": "2026-12-17T08:52:08.000Z",
+   "updated": "2026-12-18T14:21:37.000Z",
+   "summary": "Na redovitom kolegiju gradonačelnice Rijeke Ive Rinčić odobrena su sredstva za životno osiguranje dvoje djece bez odgovarajuće roditeljske skrbi te bespovratne potpore za 14 poduzetnika kojima su radovi na vodnokomunalnoj infrastrukturi otežali poslovanje. Djeci koja koriste nužni smještaj Grada Rijeke omogućeno je besplatno članstvo u Gradskoj knjižnici Rijeka."
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": []
+}

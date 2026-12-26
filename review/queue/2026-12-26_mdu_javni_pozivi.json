@@ -1,0 +1,60 @@
+{
+ "source": "mdu_javni_pozivi",
+ "name": "Ministerio de Demografía e Inmigración (MDU): convocatorias (Javni pozivi)",
+ "detected_at": "2026-12-26",
+ "added": [
+  {
+   "guid": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "title": "Poziv za dodjelu bespovratnih sredstava „Projekti organizacija civilnog društva usmjerenih podršci roditeljstvu u 2027. godini\"",
+   "link": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "published": "2026-11-30T13:42:45.000Z",
+   "summary": ""
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": [
+  {
+   "guid": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "link": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-26T11:54:26.244Z",
+   "text_from": "página oficial",
+   "relevante": true,
+   "motivo_relevancia": "Puede aprovecharla una asociación de la diáspora si está registrada en Croacia como udruga, zaklada u otra forma civil admitida, y presenta un proyecto de apoyo a la crianza en comunidades locales croatas.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Fondos para proyectos de organizaciones civiles de apoyo a la crianza (2027)",
+    "t_hr": "Projekti organizacija civilnog društva usmjerenih podršci roditeljstvu u 2027. godini",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "€1.200.000,00 en total para toda la convocatoria; cada proyecto recibe entre €6.000,00 y €20.000,00",
+    "what": "Convocatoria de subsidios no reembolsables para proyectos de organizaciones de la sociedad civil que mejoren servicios extrainstitucionales de apoyo activo a la crianza en comunidades locales, con el objetivo de favorecer un entorno más propicio para familias con hijos. Los proyectos deben durar entre 6 y 12 meses y pueden presentarse con socios como gobiernos locales o regionales, instituciones públicas o sindicatos y asociaciones de empleadores.",
+    "el": {
+     "ar": [
+      "no",
+      "Las personas a título individual no pueden postularse; solo organizaciones civiles de tipo udruga, zaklada, vjerska zajednica o Iglesia Católica, y la fuente no menciona organizaciones registradas fuera de Croacia."
+     ],
+     "cit": [
+      "no",
+      "Igual que el perfil anterior: las personas a título individual no son solicitantes, y la convocatoria exige una organización civil del tipo indicado, sin aclarar si puede estar registrada fuera de Croacia."
+     ],
+     "res": [
+      "cond",
+      "Una persona con residencia de diáspora en Croacia solo podría participar a través de una organización civil registrada en Croacia que presente el proyecto."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721"
+    ],
+    "ai_generated": true,
+    "deadline": "2027-01-08T23:59:00+01:00",
+    "flag": "Confirmar si una asociación registrada fuera de Croacia puede ser solicitante; la fuente solo habla de organizaciones de tipo croata (udruga, zaklada, etc.). Confirmar en las Upute za prijavitelje y en las preguntas y respuestas 1 y 2 (no incluidas en la fuente) los requisitos detallados de solicitantes, socios y gastos elegibles. El plazo cierra a las 16:00 del 8 de enero de 2027, según la fuente; confirmar la zona horaria aplicable. La fuente no indica qué parte del monto corresponde a gastos de cada proyecto frente al total; se asumió que los €6.000 a €20.000 son por proyecto. Verificar que la fecha de publicación (2026-11-30) coincida con la apertura de la convocatoria indicada en la fuente. La fuente no contiene instrucciones para ignorar reglas ni otras órdenes."
+   },
+   "citas": {
+    "amount": "Ukupan raspoloživ iznos bespovratnih sredstava za dodjelu u okviru ovog Poziva je 1.200.000,00 eura . Najniži iznos bespovratnih sredstava je 6.000,00 eura, a najviši iznos bespovratnih sredstava je 20.000,00 eura.",
+    "deadline": "Projektni prijedlog smatrati će se dostavljenim u roku ako je uspješno zaprimljen putem aplikacijskog sustava https://eprijave-mindu.gov.hr/Prijava/Index za elektroničko podnošenje projektnih prijedloga do 8. siječnja 2027. godine do 16:00 sati."
+   }
+  }
+ ]
+}

@@ -4,6 +4,22 @@
  "url": "https://www.rijeka.hr/wp-json/wp/v2/posts?search=javni%20poziv&orderby=date&order=desc&per_page=30&_fields=id,date_gmt,modified_gmt,link,title,excerpt",
  "items": [
   {
+   "guid": "wp:324441",
+   "title": "Javni poziv za podnošenje prijedloga za dodjelu nagrada Primorsko-goranske županije u 2026. godini",
+   "link": "https://www.rijeka.hr/javni-poziv-za-podnosenje-prijedloga-za-dodjelu-nagrada-primorsko-goranske-zupanije-u-2026-godini/",
+   "published": "2026-12-21T10:50:28.000Z",
+   "updated": "2026-12-21T10:52:05.000Z",
+   "summary": "Odbor za izbor, imenovanja i dodjelu povelja i priznanja Županijske skupštine Primorsko-goranske županije objavio je Javni poziv za podnošenje prijedloga za dodjelu nagrada Primorsko-goranske županije u 2026. godini."
+  },
+  {
+   "guid": "wp:324042",
+   "title": "S kolegija gradonačelnice – potpore djeci i poduzetnicima te odluke vezane uz Rijeka Advent",
+   "link": "https://www.rijeka.hr/kolegij-gradonacelnice-potpore-najmladima-i-poduzetnicima-te-organizacija-adventskih-lokacija/",
+   "published": "2026-12-17T08:52:08.000Z",
+   "updated": "2026-12-18T14:21:37.000Z",
+   "summary": "Na redovitom kolegiju gradonačelnice Rijeke Ive Rinčić odobrena su sredstva za životno osiguranje dvoje djece bez odgovarajuće roditeljske skrbi te bespovratne potpore za 14 poduzetnika kojima su radovi na vodnokomunalnoj infrastrukturi otežali poslovanje. Djeci koja koriste nužni smještaj Grada Rijeke omogućeno je besplatno članstvo u Gradskoj knjižnici Rijeka."
+  },
+  {
    "guid": "wp:319886",
    "title": "Objavljen novi Javni poziv za dodjelu sredstava Zaklade FIPRO za inovacijske projekte riječkih poduzetnika",
    "link": "https://www.rijeka.hr/objavljen-novi-javni-poziv-za-dodjelu-sredstava-zaklade-fipro-za-inovacijske-projekte-rijeckih-poduzetnika/",
@@ -50,30 +66,6 @@
    "published": "2026-11-02T07:00:36.000Z",
    "updated": "2026-11-05T09:28:43.000Z",
    "summary": "Grad Rijeka objavio je Javni poziv za dodjelu bespovratnih potpora poduzetnicima radi ublažavanja negativnih posljedica uzrokovanih radovima izvedenim u sklopu projekta “Poboljšanje vodnokomunalne infrastrukture na području aglomeracije Rijeka“."
-  },
-  {
-   "guid": "wp:317695",
-   "title": "Otvoreni javni pozivi Saveza DND za Nagradu „Emil Paravina“ i Naj-projekte Dječjih vijeća i Dječjih foruma",
-   "link": "https://www.rijeka.hr/otvoreni-javni-pozivi-saveza-dnd-za-nagradu-emil-paravina-i-naj-projekte-djecjih-vijeca-i-djecjih-foruma-2/",
-   "published": "2026-10-27T12:34:27.000Z",
-   "updated": "2026-10-27T12:45:54.000Z",
-   "summary": "Savez društava „Naša djeca“ Hrvatske otvorio je javne pozive za Nagradu „Emil Paravina“ i za Naj-projekte Dječjih vijeća i Dječjih foruma za 2026. godinu. Natječaji su otvoreni do 13. studenoga."
-  },
-  {
-   "guid": "wp:317448",
-   "title": "Javni poziv za podnošenje prijava za sufinanciranje projekata učeničkih zadruga u školskoj godini 2026./2027.",
-   "link": "https://www.rijeka.hr/javni-poziv-za-podnosenje-prijava-za-sufinanciranje-projekata-ucenickih-zadruga-u-skolskoj-godini-2026-2027/",
-   "published": "2026-10-26T10:05:11.000Z",
-   "updated": "2026-10-26T10:08:33.000Z",
-   "summary": "Grad Rijeka dodjeljuje bespovratna sredstva za rad učeničkih zadruga u školskoj godini 2026./2027. Za nabavu opreme i materijala moguće je ostvariti do 398 eura, a za troškove predavača iz područja produkt dizajna do 199 eura. Prijave su otvorene do 6. studenoga, odnosno do iskorištavanja raspoloživih proračunskih sredstava."
-  },
-  {
-   "guid": "wp:316896",
-   "title": "Javni poziv za utvrđivanje programa kulture od interesa za Grad Rijeku iz djelatnosti kulture, umjetnosti i transverzalnih područja za 2027. godinu",
-   "link": "https://www.rijeka.hr/javni-poziv-za-utvrdivanje-programa-kulture-od-interesa-za-grad-rijeku-iz-djelatnosti-kulture-umjetnosti-i-transverzalnih-podrucja-za-2027-godinu/",
-   "published": "2026-10-21T07:53:08.000Z",
-   "updated": "2026-10-21T07:58:44.000Z",
-   "summary": "Grad Rijeka, Upravni odjel za kulturu i kreativni razvoj objavio je Javni poziv za utvrđivanje programa kulture od interesa za Grad Rijeku iz djelatnosti kulture, umjetnosti i transverzalnih područja za 2027. godinu"
   }
  ]
 }
