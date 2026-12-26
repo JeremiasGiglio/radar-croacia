@@ -1,0 +1,157 @@
+{
+ "source": "mdu_vijesti",
+ "name": "Ministerio de Demografía e Inmigración (MDU): novedades (Vijesti)",
+ "detected_at": "2026-12-26",
+ "added": [
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/sretan-bozic-i-sretna-nova-2027-godina/7740",
+   "title": "Sretan Božić i sretna Nova 2027. godina!",
+   "link": "https://mdu.gov.hr/vijesti-4693/sretan-bozic-i-sretna-nova-2027-godina/7740",
+   "published": "2026-12-23T11:50:35.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/odrzan-dan-stipendista-u-croaticumu/7738",
+   "title": "Održan Dan stipendista u Croaticumu",
+   "link": "https://mdu.gov.hr/vijesti-4693/odrzan-dan-stipendista-u-croaticumu/7738",
+   "published": "2026-12-11T14:24:39.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministarstvo-demografije-i-useljenistva-dodijelilo-ugovore-za-kupnju-vozila-za-viseclane-obitelji/7737",
+   "title": "Ministarstvo demografije i useljeništva dodijelilo ugovore za kupnju vozila za višečlane obitelji",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministarstvo-demografije-i-useljenistva-dodijelilo-ugovore-za-kupnju-vozila-za-viseclane-obitelji/7737",
+   "published": "2026-12-11T14:13:04.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-svecanom-obiljezavanju-dana-fakulteta-hrvatskih-studija/7736",
+   "title": "Ministar Šipić na svečanom obilježavanju Dana Fakulteta hrvatskih studija",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-svecanom-obiljezavanju-dana-fakulteta-hrvatskih-studija/7736",
+   "published": "2026-12-09T15:14:57.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-saboru-predstavio-izmjene-zakona-o-rodiljnim-i-roditeljskim-potporama-podrska-obiteljima-i-djeci-mora-biti-iznad-politickih-razlika/7734",
+   "title": "Ministar Šipić u Saboru predstavio izmjene Zakona o rodiljnim i roditeljskim potporama: „Podrška obiteljima i djeci mora biti iznad političkih razlika“",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-saboru-predstavio-izmjene-zakona-o-rodiljnim-i-roditeljskim-potporama-podrska-obiteljima-i-djeci-mora-biti-iznad-politickih-razlika/7734",
+   "published": "2026-12-08T13:34:01.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/drzavna-tajnica-blazanovic-na-danu-grada-krapine/7733",
+   "title": "Državna tajnica Blažanović na Danu grada Krapine",
+   "link": "https://mdu.gov.hr/vijesti-4693/drzavna-tajnica-blazanovic-na-danu-grada-krapine/7733",
+   "published": "2026-12-07T19:14:15.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/otvoren-natjecaj-poslodavac-prijatelj-obitelji-prijave-do-8-veljace-2027/7732",
+   "title": "Otvoren natječaj „Poslodavac prijatelj obitelji“ – prijave do 8. veljače 2027.",
+   "link": "https://mdu.gov.hr/vijesti-4693/otvoren-natjecaj-poslodavac-prijatelj-obitelji-prijave-do-8-veljace-2027/7732",
+   "published": "2026-12-07T08:47:03.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-krstenju-sedmog-djeteta-obitelji-balajic-svako-dijete-dar-je-i-blagoslov-a-obitelj-nase-najvece-bogatstvo/7730",
+   "title": "Ministar Šipić na krštenju sedmog djeteta obitelji Balajić: Svako dijete dar je i blagoslov, a obitelj naše najveće bogatstvo",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-krstenju-sedmog-djeteta-obitelji-balajic-svako-dijete-dar-je-i-blagoslov-a-obitelj-nase-najvece-bogatstvo/7730",
+   "published": "2026-12-06T14:10:48.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-proloscu-i-runovicima-ulaganje-u-djecu-i-obitelji-ulaganje-je-u-buducnost-imotskog-kraja/7729",
+   "title": "Ministar Šipić u Prološcu i Runovićima: Ulaganje u djecu i obitelji ulaganje je u budućnost Imotskog kraja",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-proloscu-i-runovicima-ulaganje-u-djecu-i-obitelji-ulaganje-je-u-buducnost-imotskog-kraja/7729",
+   "published": "2026-12-04T15:22:34.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-otvaranju-6-dana-poljoprivrede-ribarstva-i-sumarstva-barac-zivot-na-selu-mora-biti-stvar-izbora-i-prilike-a-ne-odricanja/7728",
+   "title": "Ministar Šipić na otvaranju 6. dana poljoprivrede, ribarstva i šumarstva, Barać: Život na selu mora biti stvar izbora i prilike, a ne odricanja",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-otvaranju-6-dana-poljoprivrede-ribarstva-i-sumarstva-barac-zivot-na-selu-mora-biti-stvar-izbora-i-prilike-a-ne-odricanja/7728",
+   "published": "2026-12-03T15:06:12.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/otvoreni-sajmovi-croagro-i-sajam-hrane-i-zdravog-zivljenja-poljoprivreda-i-ruralni-razvoj-vazni-su-za-demografsku-buducnost-hrvatske/7727",
+   "title": "Otvoreni sajmovi CROAGRO i Sajam hrane i zdravog življenja – poljoprivreda i ruralni razvoj važni su za demografsku budućnost Hrvatske",
+   "link": "https://mdu.gov.hr/vijesti-4693/otvoreni-sajmovi-croagro-i-sajam-hrane-i-zdravog-zivljenja-poljoprivreda-i-ruralni-razvoj-vazni-su-za-demografsku-buducnost-hrvatske/7727",
+   "published": "2026-12-03T12:23:52.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/provjerite-svoje-podatke-prvenstveno-korisnici-doplatka-za-djecu/7726",
+   "title": "Provjerite svoje podatke, prvenstveno korisnici doplatka za djecu",
+   "link": "https://mdu.gov.hr/vijesti-4693/provjerite-svoje-podatke-prvenstveno-korisnici-doplatka-za-djecu/7726",
+   "published": "2026-12-03T08:21:13.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/sipic-povratak-hrvatskog-iseljenistva-nije-samo-pitanje-trzista-rada-nego-pitanje-buducnosti-hrvatske/7725",
+   "title": "Šipić: Povratak hrvatskog iseljeništva nije samo pitanje tržišta rada, nego pitanje budućnosti Hrvatske",
+   "link": "https://mdu.gov.hr/vijesti-4693/sipic-povratak-hrvatskog-iseljenistva-nije-samo-pitanje-trzista-rada-nego-pitanje-buducnosti-hrvatske/7725",
+   "published": "2026-12-02T19:00:20.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/1-2-milijuna-eura-za-projekte-udruga-koje-podrzavaju-roditelje/7722",
+   "title": "1,2 milijuna eura za projekte udruga koje podržavaju roditelje",
+   "link": "https://mdu.gov.hr/vijesti-4693/1-2-milijuna-eura-za-projekte-udruga-koje-podrzavaju-roditelje/7722",
+   "published": "2026-11-30T14:29:15.000Z",
+   "summary": ""
+  },
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-krstenju-malene-rafaele-papik-u-sivericu/7718",
+   "title": "Ministar Šipić na krštenju malene Rafaele Papik u Siveriću",
+   "link": "https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-krstenju-malene-rafaele-papik-u-sivericu/7718",
+   "published": "2026-11-28T16:15:50.000Z",
+   "summary": ""
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": [
+  {
+   "guid": "https://mdu.gov.hr/vijesti-4693/sretan-bozic-i-sretna-nova-2027-godina/7740",
+   "link": "https://mdu.gov.hr/vijesti-4693/sretan-bozic-i-sretna-nova-2027-godina/7740",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2026-12-26T11:54:33.352Z",
+   "text_from": "página oficial",
+   "relevante": false,
+   "motivo_relevancia": "Es un saludo de fin de año del ministerio y no describe ninguna convocatoria, beca ni programa que la diáspora pueda aprovechar.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Saludo de fin de año del Ministerio",
+    "t_hr": "Sretan Božić i sretna Nova 2027. godina!",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "",
+    "what": "Es una publicación de felicitaciones por Navidad y Año Nuevo 2027 en la sección de novedades del ministerio. No describe programas, becas ni plazos.",
+    "el": {
+     "ar": [
+      "no",
+      "No hay convocatoria ni programa para aplicar, solo un saludo."
+     ],
+     "cit": [
+      "no",
+      "No hay convocatoria ni programa para aplicar, solo un saludo."
+     ],
+     "res": [
+      "no",
+      "No hay convocatoria ni programa para aplicar, solo un saludo."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/vijesti-4693/sretan-bozic-i-sretna-nova-2027-godina/7740"
+    ],
+    "ai_generated": true,
+    "flag": "El aviso es solo un saludo; conviene confirmar que no haya un documento o enlace adjunto con convocatoria que no aparezca en el texto copiado. La categoría 'proy' se eligió por descarte porque el aviso no encaja en ninguna categoría real; podría no publicarse en el Radar."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  }
+ ]
+}
