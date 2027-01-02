@@ -1,0 +1,59 @@
+{
+ "source": "mdu_javni_pozivi",
+ "name": "Ministerio de Demografía e Inmigración (MDU): convocatorias (Javni pozivi)",
+ "detected_at": "2027-01-02",
+ "added": [
+  {
+   "guid": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "title": "Poziv za dodjelu bespovratnih sredstava „Projekti organizacija civilnog društva usmjerenih podršci roditeljstvu u 2027. godini\"",
+   "link": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "published": "2026-11-30T13:42:45.000Z",
+   "summary": ""
+  }
+ ],
+ "changed": [],
+ "instrucciones": "Revisar a mano. Si aplica a descendientes, crear o actualizar la ficha en site/data/opportunities.json.",
+ "borradores": [
+  {
+   "guid": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "link": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
+   "model": "claude-haiku-5-5",
+   "generated_at": "2027-01-02T12:30:01.297Z",
+   "text_from": "página oficial",
+   "relevante": true,
+   "motivo_relevancia": "Puede interesar a asociaciones de la diáspora que estén registradas en Croacia y cuyas actividades incluyan apoyo a la crianza, ya que el llamado financia proyectos de organizaciones civiles.",
+   "ficha": {
+    "cat": "proy",
+    "t": "Fondos para proyectos de organizaciones civiles de apoyo a la crianza (2027)",
+    "t_hr": "Poziv za dodjelu bespovratnih sredstava „Projekti organizacija civilnog društva usmjerenih podršci roditeljstvu u 2027. godini\"",
+    "who": "Ministerio de Demografía e Inmigración (Ministarstvo demografije i useljeništva)",
+    "amount": "",
+    "what": "Es una convocatoria de subsidios no reembolsables para organizaciones de la sociedad civil que desarrollen servicios extrainstitucionales de apoyo activo a la crianza en comunidades locales, con el objetivo de mejorar el entorno para familias con hijos. Los proyectos deben durar entre 6 y 12 meses. Las personas no pueden postularse a título individual.",
+    "el": {
+     "ar": [
+      "cond",
+      "Solo pueden postularse organizaciones civiles; una asociación de la diáspora podría hacerlo si está registrada en Croacia y su actividad encaja con el llamado."
+     ],
+     "cit": [
+      "cond",
+      "Igual que para quienes no tienen ciudadanía: solo organizaciones civiles, y la fuente no aclara si deben tener sede en Croacia."
+     ],
+     "res": [
+      "no",
+      "Va dirigida a organizaciones, no a personas con residencia de diáspora."
+     ]
+    },
+    "src": [
+     "mdu.gov.hr",
+     "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721"
+    ],
+    "ai_generated": true,
+    "flag": "Confirmar si la fuente exige que la organización esté registrada o tenga sede en Croacia; el texto no lo dice de forma explícita pero los prijavitelji son organizaciones croatas. Confirmar si una asociación de la diáspora sin sede en Croacia puede postularse; revisar las Upute za prijavitelje, que no se analizaron. El monto de 1.200.000 euros es el total de la convocatoria; los montos de 6.000 a 20.000 euros son por proyecto. La solicitud se presenta por el sistema electrónico indicado en la fuente; el enlace no se incluyó según las reglas. Los documentos de preguntas y respuestas y el formulario de proyecto no fueron revisados. Los socios pueden ser sindicatos, unidades de gobierno local o regional e instituciones públicas, según la fuente. Se borró el monto «1.200.000 euros en total para toda la convocatoria; cada proyecto recibe entre 6.000 y 20.000 euros»: no aparece textual en la fuente. Revisar el PDF de la convocatoria. Se borró el plazo «2027-01-08»: no coincide con una fecha textual de la fuente."
+   },
+   "citas": {
+    "amount": null,
+    "deadline": null
+   }
+  }
+ ]
+}
